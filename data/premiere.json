@@ -1,0 +1,112 @@
+{
+  "note": "STAND-IN command file",
+  "show": "premiere",
+  "commands": [
+    {
+      "key": "premiere-open",
+      "version": 0,
+      "action": "open",
+      "score": "orbit"
+    },
+    {
+      "key": "premiere-q1",
+      "version": 1,
+      "action": "queue",
+      "target": [
+        8,
+        9
+      ]
+    },
+    {
+      "key": "premiere-r1",
+      "version": 2,
+      "action": "record",
+      "stall": 0
+    },
+    {
+      "key": "premiere-q2",
+      "version": 3,
+      "action": "queue",
+      "target": [
+        8,
+        9
+      ]
+    },
+    {
+      "key": "premiere-r2",
+      "version": 4,
+      "action": "record",
+      "stall": -1
+    },
+    {
+      "key": "premiere-q3",
+      "version": 5,
+      "action": "queue",
+      "target": [
+        8,
+        9
+      ]
+    },
+    {
+      "key": "premiere-r3",
+      "version": 6,
+      "action": "record",
+      "stall": -1
+    },
+    {
+      "key": "premiere-q4",
+      "version": 7,
+      "action": "queue",
+      "target": [
+        8,
+        9
+      ]
+    },
+    {
+      "key": "premiere-r4",
+      "version": 8,
+      "action": "record",
+      "stall": -1
+    },
+    {
+      "key": "premiere-q5",
+      "version": 9,
+      "action": "queue",
+      "target": [
+        5,
+        9
+      ]
+    },
+    {
+      "key": "premiere-r5",
+      "version": 10,
+      "action": "record",
+      "stall": -1
+    },
+    {
+      "key": "premiere-q6",
+      "version": 11,
+      "action": "queue",
+      "target": [
+        5,
+        12
+      ]
+    },
+    {
+      "key": "premiere-r6",
+      "version": 12,
+      "action": "record",
+      "stall": -1
+    },
+    {
+      "key": "premiere-submit",
+      "version": 13,
+      "action": "submit"
+    },
+    {
+      "key": "premiere-publish",
+      "version": 14,
+      "action": "publish"
+    }
+  ]
+}

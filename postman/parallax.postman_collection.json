@@ -1,0 +1,566 @@
+{
+ "info": {
+  "name": "Parallax",
+  "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+ },
+ "item": [
+  {
+   "name": "login director",
+   "request": {
+    "method": "POST",
+    "url": "{{baseUrl}}/login",
+    "header": [
+     {
+      "key": "content-type",
+      "value": "application/json"
+     }
+    ],
+    "body": {
+     "mode": "raw",
+     "raw": "{\"username\": \"director\", \"password\": \"{{directorPassword}}\"}"
+    }
+   },
+   "event": [
+    {
+     "listen": "test",
+     "script": {
+      "exec": [
+       "pm.test('200', () => pm.response.to.have.status(200));",
+       "pm.environment.set('directorToken', pm.response.json().token);",
+       "pm.environment.set('show', 'pm-' + Date.now());",
+       "pm.environment.set('version', 0);"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "name": "login operator",
+   "request": {
+    "method": "POST",
+    "url": "{{baseUrl}}/login",
+    "header": [
+     {
+      "key": "content-type",
+      "value": "application/json"
+     }
+    ],
+    "body": {
+     "mode": "raw",
+     "raw": "{\"username\": \"operator\", \"password\": \"{{operatorPassword}}\"}"
+    }
+   },
+   "event": [
+    {
+     "listen": "test",
+     "script": {
+      "exec": [
+       "pm.test('200', () => pm.response.to.have.status(200));",
+       "pm.environment.set('operatorToken', pm.response.json().token);"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "name": "login critic",
+   "request": {
+    "method": "POST",
+    "url": "{{baseUrl}}/login",
+    "header": [
+     {
+      "key": "content-type",
+      "value": "application/json"
+     }
+    ],
+    "body": {
+     "mode": "raw",
+     "raw": "{\"username\": \"critic\", \"password\": \"{{criticPassword}}\"}"
+    }
+   },
+   "event": [
+    {
+     "listen": "test",
+     "script": {
+      "exec": [
+       "pm.test('200', () => pm.response.to.have.status(200));",
+       "pm.environment.set('criticToken', pm.response.json().token);"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "name": "list scores",
+   "request": {
+    "method": "GET",
+    "url": "{{baseUrl}}/scores",
+    "header": [
+     {
+      "key": "content-type",
+      "value": "application/json"
+     },
+     {
+      "key": "authorization",
+      "value": "Bearer {{directorToken}}"
+     }
+    ]
+   },
+   "event": [
+    {
+     "listen": "test",
+     "script": {
+      "exec": [
+       "pm.test('200', () => pm.response.to.have.status(200));"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "name": "analysis",
+   "request": {
+    "method": "POST",
+    "url": "{{baseUrl}}/analysis",
+    "header": [
+     {
+      "key": "content-type",
+      "value": "application/json"
+     },
+     {
+      "key": "authorization",
+      "value": "Bearer {{directorToken}}"
+     }
+    ],
+    "body": {
+     "mode": "raw",
+     "raw": "{\"score\": \"orbit\"}"
+    }
+   },
+   "event": [
+    {
+     "listen": "test",
+     "script": {
+      "exec": [
+       "pm.test('200', () => pm.response.to.have.status(200));"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "name": "plan",
+   "request": {
+    "method": "POST",
+    "url": "{{baseUrl}}/plan",
+    "header": [
+     {
+      "key": "content-type",
+      "value": "application/json"
+     },
+     {
+      "key": "authorization",
+      "value": "Bearer {{directorToken}}"
+     }
+    ],
+    "body": {
+     "mode": "raw",
+     "raw": "{\"score\": \"orbit\"}"
+    }
+   },
+   "event": [
+    {
+     "listen": "test",
+     "script": {
+      "exec": [
+       "pm.test('200', () => pm.response.to.have.status(200));"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "name": "open show",
+   "request": {
+    "method": "POST",
+    "url": "{{baseUrl}}/shows/{{show}}/events",
+    "header": [
+     {
+      "key": "content-type",
+      "value": "application/json"
+     },
+     {
+      "key": "authorization",
+      "value": "Bearer {{directorToken}}"
+     }
+    ],
+    "body": {
+     "mode": "raw",
+     "raw": "{\"key\": \"open\", \"version\": 0, \"action\": \"open\", \"score\": \"orbit\"}"
+    }
+   },
+   "event": [
+    {
+     "listen": "test",
+     "script": {
+      "exec": [
+       "pm.test('200', () => pm.response.to.have.status(200));",
+       "pm.environment.set('version', pm.response.json().version);"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "name": "read show",
+   "request": {
+    "method": "GET",
+    "url": "{{baseUrl}}/shows/{{show}}",
+    "header": [
+     {
+      "key": "content-type",
+      "value": "application/json"
+     },
+     {
+      "key": "authorization",
+      "value": "Bearer {{directorToken}}"
+     }
+    ]
+   },
+   "event": [
+    {
+     "listen": "test",
+     "script": {
+      "exec": [
+       "pm.test('200', () => pm.response.to.have.status(200));",
+       "pm.environment.set('target', JSON.stringify(pm.response.json().guide.preferred));"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "name": "queue",
+   "request": {
+    "method": "POST",
+    "url": "{{baseUrl}}/shows/{{show}}/events",
+    "header": [
+     {
+      "key": "content-type",
+      "value": "application/json"
+     },
+     {
+      "key": "authorization",
+      "value": "Bearer {{directorToken}}"
+     }
+    ],
+    "body": {
+     "mode": "raw",
+     "raw": "{\"key\":\"q1\",\"version\":{{version}},\"action\":\"queue\",\"target\":{{target}}}"
+    }
+   },
+   "event": [
+    {
+     "listen": "test",
+     "script": {
+      "exec": [
+       "pm.test('200', () => pm.response.to.have.status(200));",
+       "pm.environment.set('version', pm.response.json().version);"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "name": "record (operator)",
+   "request": {
+    "method": "POST",
+    "url": "{{baseUrl}}/shows/{{show}}/events",
+    "header": [
+     {
+      "key": "content-type",
+      "value": "application/json"
+     },
+     {
+      "key": "authorization",
+      "value": "Bearer {{operatorToken}}"
+     }
+    ],
+    "body": {
+     "mode": "raw",
+     "raw": "{\"key\":\"r1\",\"version\":{{version}},\"action\":\"record\",\"stall\":-1}"
+    }
+   },
+   "event": [
+    {
+     "listen": "test",
+     "script": {
+      "exec": [
+       "pm.test('200', () => pm.response.to.have.status(200));",
+       "pm.environment.set('version', pm.response.json().version);"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "name": "events",
+   "request": {
+    "method": "GET",
+    "url": "{{baseUrl}}/shows/{{show}}/events",
+    "header": [
+     {
+      "key": "content-type",
+      "value": "application/json"
+     },
+     {
+      "key": "authorization",
+      "value": "Bearer {{criticToken}}"
+     }
+    ]
+   },
+   "event": [
+    {
+     "listen": "test",
+     "script": {
+      "exec": [
+       "pm.test('200', () => pm.response.to.have.status(200));"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "name": "historical version",
+   "request": {
+    "method": "GET",
+    "url": "{{baseUrl}}/shows/{{show}}?version=2",
+    "header": [
+     {
+      "key": "content-type",
+      "value": "application/json"
+     },
+     {
+      "key": "authorization",
+      "value": "Bearer {{directorToken}}"
+     }
+    ]
+   },
+   "event": [
+    {
+     "listen": "test",
+     "script": {
+      "exec": [
+       "pm.test('200', () => pm.response.to.have.status(200));"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "name": "check (private preview)",
+   "request": {
+    "method": "POST",
+    "url": "{{baseUrl}}/check",
+    "header": [
+     {
+      "key": "content-type",
+      "value": "application/json"
+     },
+     {
+      "key": "authorization",
+      "value": "Bearer {{directorToken}}"
+     }
+    ],
+    "body": {
+     "mode": "raw",
+     "raw": "{\"score\": \"orbit\", \"beat\": 0, \"pose\": [0, 1], \"used\": false, \"target\": [0, 1], \"stall\": -1}"
+    }
+   },
+   "event": [
+    {
+     "listen": "test",
+     "script": {
+      "exec": [
+       "pm.test('answered', () => pm.expect(pm.response.code).to.be.oneOf([200,400]));"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "name": "forbidden: critic opens",
+   "request": {
+    "method": "POST",
+    "url": "{{baseUrl}}/shows/{{show}}/events",
+    "header": [
+     {
+      "key": "content-type",
+      "value": "application/json"
+     },
+     {
+      "key": "authorization",
+      "value": "Bearer {{criticToken}}"
+     }
+    ],
+    "body": {
+     "mode": "raw",
+     "raw": "{\"key\": \"x\", \"version\": 0, \"action\": \"open\", \"score\": \"orbit\"}"
+    }
+   },
+   "event": [
+    {
+     "listen": "test",
+     "script": {
+      "exec": [
+       "pm.test('403', () => pm.response.to.have.status(403));"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "name": "smallest concession",
+   "request": {
+    "method": "POST",
+    "url": "{{baseUrl}}/edits",
+    "header": [
+     {
+      "key": "content-type",
+      "value": "application/json"
+     },
+     {
+      "key": "authorization",
+      "value": "Bearer {{directorToken}}"
+     }
+    ],
+    "body": {
+     "mode": "raw",
+     "raw": "{\"score\": \"orbit\"}"
+    }
+   },
+   "event": [
+    {
+     "listen": "test",
+     "script": {
+      "exec": [
+       "pm.test('200', () => pm.response.to.have.status(200));"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "name": "model predict",
+   "request": {
+    "method": "POST",
+    "url": "{{baseUrl}}/model/predict",
+    "header": [
+     {
+      "key": "content-type",
+      "value": "application/json"
+     },
+     {
+      "key": "authorization",
+      "value": "Bearer {{directorToken}}"
+     }
+    ],
+    "body": {
+     "mode": "raw",
+     "raw": "{\"contrast\": 40, \"focus\": 80, \"haze\": 5}"
+    }
+   },
+   "event": [
+    {
+     "listen": "test",
+     "script": {
+      "exec": [
+       "pm.test('200', () => pm.response.to.have.status(200));"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "name": "report",
+   "request": {
+    "method": "GET",
+    "url": "{{baseUrl}}/shows/{{show}}/report",
+    "header": [
+     {
+      "key": "content-type",
+      "value": "application/json"
+     },
+     {
+      "key": "authorization",
+      "value": "Bearer {{criticToken}}"
+     }
+    ]
+   },
+   "event": [
+    {
+     "listen": "test",
+     "script": {
+      "exec": [
+       "pm.test('200', () => pm.response.to.have.status(200));"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "name": "certificate",
+   "request": {
+    "method": "GET",
+    "url": "{{baseUrl}}/certificates/orbit",
+    "header": [
+     {
+      "key": "content-type",
+      "value": "application/json"
+     },
+     {
+      "key": "authorization",
+      "value": "Bearer {{directorToken}}"
+     }
+    ]
+   },
+   "event": [
+    {
+     "listen": "test",
+     "script": {
+      "exec": [
+       "pm.test('200', () => pm.response.to.have.status(200));"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "name": "logout director",
+   "request": {
+    "method": "POST",
+    "url": "{{baseUrl}}/logout",
+    "header": [
+     {
+      "key": "content-type",
+      "value": "application/json"
+     },
+     {
+      "key": "authorization",
+      "value": "Bearer {{directorToken}}"
+     }
+    ]
+   },
+   "event": [
+    {
+     "listen": "test",
+     "script": {
+      "exec": [
+       "pm.test('204', () => pm.response.to.have.status(204));"
+      ]
+     }
+    }
+   ]
+  }
+ ]
+}

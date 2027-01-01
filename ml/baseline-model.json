@@ -1,0 +1,12 @@
+{
+  "type": "constant",
+  "features": [
+    "contrast",
+    "focus",
+    "haze"
+  ],
+  "params": {
+    "p": 0.5911111111111111
+  },
+  "version": "constant-0691264cac"
+}

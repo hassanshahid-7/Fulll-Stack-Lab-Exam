@@ -1,0 +1,15 @@
+groups:
+  - name: parallax
+    rules:
+      - alert: ReplicaRedundancyLost
+        expr: sum(up{job="parallax"}) < 2
+        for: 30s
+        labels: { severity: warning }
+        annotations: { summary: 'Fewer than two API replicas are up', first_response: 'docker compose ps; docker compose logs api1 api2; docker compose start <service>' }
+      - alert: DegradedUserExperience
+        expr: >
+          histogram_quantile(0.95, sum(rate(http_request_duration_seconds_bucket[2m])) by (le)) > 0.5
+          or sum(rate(http_requests_total{status=~"5.."}[2m])) / sum(rate(http_requests_total[2m])) > 0.01
+        for: 2m
+        labels: { severity: critical }
+        annotations: { summary: 'p95 above 500 ms or more than 1% server errors', first_response: 'Check the Grafana latency panel, API logs by requestId, and PostgreSQL activity' }

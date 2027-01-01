@@ -1,0 +1,122 @@
+[
+  {
+    "contrast": 20,
+    "focus": 80,
+    "haze": 17,
+    "offline": 0.2505837357855883
+  },
+  {
+    "contrast": 40,
+    "focus": 60,
+    "haze": 8,
+    "offline": 0.5228589831065095
+  },
+  {
+    "contrast": 20,
+    "focus": 60,
+    "haze": 16,
+    "offline": 0.19582210160316968
+  },
+  {
+    "contrast": 20,
+    "focus": 60,
+    "haze": 16,
+    "offline": 0.19582210160316968
+  },
+  {
+    "contrast": 40,
+    "focus": 80,
+    "haze": 3,
+    "offline": 0.7476273704561324
+  },
+  {
+    "contrast": 20,
+    "focus": 100,
+    "haze": 0,
+    "offline": 0.7634429468631361
+  },
+  {
+    "contrast": 60,
+    "focus": 80,
+    "haze": 16,
+    "offline": 0.6059272592455839
+  },
+  {
+    "contrast": 20,
+    "focus": 100,
+    "haze": 14,
+    "offline": 0.3962520291669982
+  },
+  {
+    "contrast": 80,
+    "focus": 80,
+    "haze": 6,
+    "offline": 0.9039281700667072
+  },
+  {
+    "contrast": 80,
+    "focus": 100,
+    "haze": 14,
+    "offline": 0.8574026567167499
+  },
+  {
+    "contrast": 40,
+    "focus": 60,
+    "haze": 2,
+    "offline": 0.6911392700423031
+  },
+  {
+    "contrast": 60,
+    "focus": 100,
+    "haze": 3,
+    "offline": 0.9023858044969335
+  },
+  {
+    "contrast": 60,
+    "focus": 80,
+    "haze": 24,
+    "offline": 0.448114154970584
+  },
+  {
+    "contrast": 20,
+    "focus": 80,
+    "haze": 10,
+    "offline": 0.3970047349492649
+  },
+  {
+    "contrast": 60,
+    "focus": 60,
+    "haze": 10,
+    "offline": 0.6485656252452392
+  },
+  {
+    "contrast": 20,
+    "focus": 60,
+    "haze": 13,
+    "offline": 0.24414727482560736
+  },
+  {
+    "contrast": 80,
+    "focus": 100,
+    "haze": 18,
+    "offline": 0.8073426552530876
+  },
+  {
+    "contrast": 60,
+    "focus": 80,
+    "haze": 14,
+    "offline": 0.6493018772389629
+  },
+  {
+    "contrast": 40,
+    "focus": 60,
+    "haze": 3,
+    "offline": 0.6637229625148492
+  },
+  {
+    "contrast": 40,
+    "focus": 80,
+    "haze": 6,
+    "offline": 0.673730114882772
+  }
+]

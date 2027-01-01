@@ -1,0 +1,313 @@
+{
+  "dataSha256": "0691264cac3281b17ab31f528cbacd5d90472932f08f7845e052a86e602e9f21",
+  "standInData": true,
+  "split": {
+    "fit": "1-75",
+    "select": "76-90",
+    "test": "91-140",
+    "refit": "1-90"
+  },
+  "transforms": "per-feature z-score fitted on the training rows only",
+  "selection": [
+    {
+      "name": "constant",
+      "n": 300,
+      "brier": 0.24779377777777764,
+      "bands": [
+        {
+          "band": "[0.0, 0.2)",
+          "count": 0,
+          "empty": true,
+          "meanPredicted": null,
+          "observed": null
+        },
+        {
+          "band": "[0.2, 0.4)",
+          "count": 0,
+          "empty": true,
+          "meanPredicted": null,
+          "observed": null
+        },
+        {
+          "band": "[0.4, 0.6)",
+          "count": 300,
+          "empty": false,
+          "meanPredicted": 0.5973333333333325,
+          "observed": 0.56
+        },
+        {
+          "band": "[0.6, 0.8)",
+          "count": 0,
+          "empty": true,
+          "meanPredicted": null,
+          "observed": null
+        },
+        {
+          "band": "[0.8, 1.0]",
+          "count": 0,
+          "empty": true,
+          "meanPredicted": null,
+          "observed": null
+        }
+      ]
+    },
+    {
+      "name": "logistic",
+      "n": 300,
+      "brier": 0.18880283550143023,
+      "bands": [
+        {
+          "band": "[0.0, 0.2)",
+          "count": 25,
+          "empty": false,
+          "meanPredicted": 0.1381737526341944,
+          "observed": 0.12
+        },
+        {
+          "band": "[0.2, 0.4)",
+          "count": 56,
+          "empty": false,
+          "meanPredicted": 0.3119629656805888,
+          "observed": 0.32142857142857145
+        },
+        {
+          "band": "[0.4, 0.6)",
+          "count": 63,
+          "empty": false,
+          "meanPredicted": 0.4982700051663075,
+          "observed": 0.47619047619047616
+        },
+        {
+          "band": "[0.6, 0.8)",
+          "count": 75,
+          "empty": false,
+          "meanPredicted": 0.6993366007586898,
+          "observed": 0.6533333333333333
+        },
+        {
+          "band": "[0.8, 1.0]",
+          "count": 81,
+          "empty": false,
+          "meanPredicted": 0.8876109064257404,
+          "observed": 0.8395061728395061
+        }
+      ]
+    },
+    {
+      "name": "naive-bayes",
+      "n": 300,
+      "brier": 0.18819067755187446,
+      "bands": [
+        {
+          "band": "[0.0, 0.2)",
+          "count": 15,
+          "empty": false,
+          "meanPredicted": 0.1531784205652073,
+          "observed": 0.06666666666666667
+        },
+        {
+          "band": "[0.2, 0.4)",
+          "count": 54,
+          "empty": false,
+          "meanPredicted": 0.3096597426931299,
+          "observed": 0.24074074074074073
+        },
+        {
+          "band": "[0.4, 0.6)",
+          "count": 76,
+          "empty": false,
+          "meanPredicted": 0.5024064960037699,
+          "observed": 0.47368421052631576
+        },
+        {
+          "band": "[0.6, 0.8)",
+          "count": 85,
+          "empty": false,
+          "meanPredicted": 0.7059629089795075,
+          "observed": 0.6941176470588235
+        },
+        {
+          "band": "[0.8, 1.0]",
+          "count": 70,
+          "empty": false,
+          "meanPredicted": 0.8803914329755849,
+          "observed": 0.8428571428571429
+        }
+      ]
+    }
+  ],
+  "chosen": "naive-bayes",
+  "test": {
+    "constant": {
+      "n": 1000,
+      "brier": 0.24663901234567637,
+      "bands": [
+        {
+          "band": "[0.0, 0.2)",
+          "count": 0,
+          "empty": true,
+          "meanPredicted": null,
+          "observed": null
+        },
+        {
+          "band": "[0.2, 0.4)",
+          "count": 0,
+          "empty": true,
+          "meanPredicted": null,
+          "observed": null
+        },
+        {
+          "band": "[0.4, 0.6)",
+          "count": 1000,
+          "empty": false,
+          "meanPredicted": 0.5911111111111048,
+          "observed": 0.564
+        },
+        {
+          "band": "[0.6, 0.8)",
+          "count": 0,
+          "empty": true,
+          "meanPredicted": null,
+          "observed": null
+        },
+        {
+          "band": "[0.8, 1.0]",
+          "count": 0,
+          "empty": true,
+          "meanPredicted": null,
+          "observed": null
+        }
+      ]
+    },
+    "logistic": {
+      "n": 1000,
+      "brier": 0.1908300189094229,
+      "bands": [
+        {
+          "band": "[0.0, 0.2)",
+          "count": 79,
+          "empty": false,
+          "meanPredicted": 0.13817866012065824,
+          "observed": 0.10126582278481013
+        },
+        {
+          "band": "[0.2, 0.4)",
+          "count": 190,
+          "empty": false,
+          "meanPredicted": 0.29401448749972353,
+          "observed": 0.34210526315789475
+        },
+        {
+          "band": "[0.4, 0.6)",
+          "count": 218,
+          "empty": false,
+          "meanPredicted": 0.5040927157052458,
+          "observed": 0.46788990825688076
+        },
+        {
+          "band": "[0.6, 0.8)",
+          "count": 257,
+          "empty": false,
+          "meanPredicted": 0.6999981342361872,
+          "observed": 0.6264591439688716
+        },
+        {
+          "band": "[0.8, 1.0]",
+          "count": 256,
+          "empty": false,
+          "meanPredicted": 0.8824417636870026,
+          "observed": 0.890625
+        }
+      ]
+    },
+    "naive-bayes": {
+      "n": 1000,
+      "brier": 0.19036796395678093,
+      "bands": [
+        {
+          "band": "[0.0, 0.2)",
+          "count": 46,
+          "empty": false,
+          "meanPredicted": 0.15529621058306994,
+          "observed": 0.043478260869565216
+        },
+        {
+          "band": "[0.2, 0.4)",
+          "count": 205,
+          "empty": false,
+          "meanPredicted": 0.3033578348507076,
+          "observed": 0.3073170731707317
+        },
+        {
+          "band": "[0.4, 0.6)",
+          "count": 235,
+          "empty": false,
+          "meanPredicted": 0.5046284474041662,
+          "observed": 0.46808510638297873
+        },
+        {
+          "band": "[0.6, 0.8)",
+          "count": 295,
+          "empty": false,
+          "meanPredicted": 0.7024551817923178,
+          "observed": 0.6508474576271186
+        },
+        {
+          "band": "[0.8, 1.0]",
+          "count": 219,
+          "empty": false,
+          "meanPredicted": 0.875550585126365,
+          "observed": 0.8995433789954338
+        }
+      ]
+    }
+  },
+  "worstSession": {
+    "session": 92,
+    "brier": 0.2994681831600399,
+    "n": 20,
+    "observedVisible": 13,
+    "rows": [
+      {
+        "session": 92,
+        "contrast": 60,
+        "focus": 60,
+        "haze": 18,
+        "visible": 1,
+        "predicted": 0.4622856841860867
+      },
+      {
+        "session": 92,
+        "contrast": 80,
+        "focus": 60,
+        "haze": 12,
+        "visible": 0,
+        "predicted": 0.7657232200846498
+      },
+      {
+        "session": 92,
+        "contrast": 40,
+        "focus": 60,
+        "haze": 22,
+        "visible": 1,
+        "predicted": 0.22992532829178441
+      },
+      {
+        "session": 92,
+        "contrast": 60,
+        "focus": 100,
+        "haze": 24,
+        "visible": 1,
+        "predicted": 0.5477040297799454
+      },
+      {
+        "session": 92,
+        "contrast": 60,
+        "focus": 100,
+        "haze": 0,
+        "visible": 1,
+        "predicted": 0.9314014389429531
+      }
+    ]
+  }
+}

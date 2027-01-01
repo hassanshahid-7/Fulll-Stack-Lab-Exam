@@ -1,0 +1,6 @@
+global: { scrape_interval: 5s, evaluation_interval: 5s }
+rule_files: ['alerts.yml']
+scrape_configs:
+  - job_name: parallax
+    static_configs:
+      - targets: ['api1:3000', 'api2:3000']
