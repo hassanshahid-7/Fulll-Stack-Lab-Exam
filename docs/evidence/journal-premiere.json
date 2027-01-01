@@ -1,0 +1,1528 @@
+[
+ {
+  "id": 16,
+  "showName": "premiere",
+  "version": 1,
+  "commandKey": "premiere-open",
+  "actor": "director",
+  "role": "director",
+  "action": "open",
+  "input": {
+   "key": "premiere-open",
+   "score": "orbit",
+   "action": "open",
+   "version": 0
+  },
+  "scoreHash": "2509eb7e20cecf72d6dc42366091736799006954c97ba96b638633c7888f235f",
+  "modelVersion": "naive-bayes-0691264cac",
+  "response": {
+   "show": "premiere",
+   "state": {
+    "beat": 0,
+    "loss": 0,
+    "pose": [
+     5,
+     12
+    ],
+    "used": false,
+    "score": "orbit",
+    "energy": 0,
+    "status": "Live",
+    "history": [],
+    "pending": null,
+    "scoreHash": "2509eb7e20cecf72d6dc42366091736799006954c97ba96b638633c7888f235f",
+    "modelVersion": "naive-bayes-0691264cac",
+    "followedPolicy": true
+   },
+   "version": 1,
+   "accepted": "open"
+  },
+  "requestId": "1ca36ac8-9ad2-400f-8772-889341a891b4",
+  "createdAt": "2027-01-01T05:06:52.543Z"
+ },
+ {
+  "id": 17,
+  "showName": "premiere",
+  "version": 2,
+  "commandKey": "premiere-q1",
+  "actor": "director",
+  "role": "director",
+  "action": "queue",
+  "input": {
+   "key": "premiere-q1",
+   "action": "queue",
+   "target": [
+    8,
+    9
+   ],
+   "version": 1
+  },
+  "scoreHash": "2509eb7e20cecf72d6dc42366091736799006954c97ba96b638633c7888f235f",
+  "modelVersion": "naive-bayes-0691264cac",
+  "response": {
+   "show": "premiere",
+   "state": {
+    "beat": 0,
+    "loss": 0,
+    "pose": [
+     5,
+     12
+    ],
+    "used": false,
+    "score": "orbit",
+    "energy": 0,
+    "status": "Pending",
+    "history": [],
+    "pending": [
+     8,
+     9
+    ],
+    "scoreHash": "2509eb7e20cecf72d6dc42366091736799006954c97ba96b638633c7888f235f",
+    "modelVersion": "naive-bayes-0691264cac",
+    "followedPolicy": true
+   },
+   "version": 2,
+   "accepted": "queue"
+  },
+  "requestId": "e7e5d8e1-8d0a-4ec6-af7f-7863f4af1ba5",
+  "createdAt": "2027-01-01T05:06:52.558Z"
+ },
+ {
+  "id": 18,
+  "showName": "premiere",
+  "version": 3,
+  "commandKey": "premiere-r1",
+  "actor": "operator",
+  "role": "operator",
+  "action": "record",
+  "input": {
+   "key": "premiere-r1",
+   "stall": 0,
+   "action": "record",
+   "version": 2
+  },
+  "scoreHash": "2509eb7e20cecf72d6dc42366091736799006954c97ba96b638633c7888f235f",
+  "modelVersion": "naive-bayes-0691264cac",
+  "response": {
+   "show": "premiere",
+   "state": {
+    "beat": 1,
+    "loss": 482,
+    "pose": [
+     5,
+     9
+    ],
+    "used": true,
+    "score": "orbit",
+    "energy": 2,
+    "status": "Live",
+    "history": [
+     {
+      "beat": 1,
+      "from": [
+       5,
+       12
+      ],
+      "loss": 482,
+      "pose": [
+       5,
+       9
+      ],
+      "stall": 0,
+      "energy": 2,
+      "target": [
+       8,
+       9
+      ]
+     }
+    ],
+    "pending": null,
+    "scoreHash": "2509eb7e20cecf72d6dc42366091736799006954c97ba96b638633c7888f235f",
+    "modelVersion": "naive-bayes-0691264cac",
+    "followedPolicy": true
+   },
+   "version": 3,
+   "accepted": "record"
+  },
+  "requestId": "31379e88-8338-48d6-9309-184a6ed82a7a",
+  "createdAt": "2027-01-01T05:06:52.564Z"
+ },
+ {
+  "id": 19,
+  "showName": "premiere",
+  "version": 4,
+  "commandKey": "premiere-q2",
+  "actor": "director",
+  "role": "director",
+  "action": "queue",
+  "input": {
+   "key": "premiere-q2",
+   "action": "queue",
+   "target": [
+    8,
+    9
+   ],
+   "version": 3
+  },
+  "scoreHash": "2509eb7e20cecf72d6dc42366091736799006954c97ba96b638633c7888f235f",
+  "modelVersion": "naive-bayes-0691264cac",
+  "response": {
+   "show": "premiere",
+   "state": {
+    "beat": 1,
+    "loss": 482,
+    "pose": [
+     5,
+     9
+    ],
+    "used": true,
+    "score": "orbit",
+    "energy": 2,
+    "status": "Pending",
+    "history": [
+     {
+      "beat": 1,
+      "from": [
+       5,
+       12
+      ],
+      "loss": 482,
+      "pose": [
+       5,
+       9
+      ],
+      "stall": 0,
+      "energy": 2,
+      "target": [
+       8,
+       9
+      ]
+     }
+    ],
+    "pending": [
+     8,
+     9
+    ],
+    "scoreHash": "2509eb7e20cecf72d6dc42366091736799006954c97ba96b638633c7888f235f",
+    "modelVersion": "naive-bayes-0691264cac",
+    "followedPolicy": true
+   },
+   "version": 4,
+   "accepted": "queue"
+  },
+  "requestId": "50fdd62e-d2bc-457d-bd99-0cdd808df265",
+  "createdAt": "2027-01-01T05:06:52.575Z"
+ },
+ {
+  "id": 20,
+  "showName": "premiere",
+  "version": 5,
+  "commandKey": "premiere-r2",
+  "actor": "operator",
+  "role": "operator",
+  "action": "record",
+  "input": {
+   "key": "premiere-r2",
+   "stall": -1,
+   "action": "record",
+   "version": 4
+  },
+  "scoreHash": "2509eb7e20cecf72d6dc42366091736799006954c97ba96b638633c7888f235f",
+  "modelVersion": "naive-bayes-0691264cac",
+  "response": {
+   "show": "premiere",
+   "state": {
+    "beat": 2,
+    "loss": 758,
+    "pose": [
+     8,
+     9
+    ],
+    "used": true,
+    "score": "orbit",
+    "energy": 3,
+    "status": "Live",
+    "history": [
+     {
+      "beat": 1,
+      "from": [
+       5,
+       12
+      ],
+      "loss": 482,
+      "pose": [
+       5,
+       9
+      ],
+      "stall": 0,
+      "energy": 2,
+      "target": [
+       8,
+       9
+      ]
+     },
+     {
+      "beat": 2,
+      "from": [
+       5,
+       9
+      ],
+      "loss": 276,
+      "pose": [
+       8,
+       9
+      ],
+      "stall": -1,
+      "energy": 1,
+      "target": [
+       8,
+       9
+      ]
+     }
+    ],
+    "pending": null,
+    "scoreHash": "2509eb7e20cecf72d6dc42366091736799006954c97ba96b638633c7888f235f",
+    "modelVersion": "naive-bayes-0691264cac",
+    "followedPolicy": true
+   },
+   "version": 5,
+   "accepted": "record"
+  },
+  "requestId": "1ef40383-9b57-4732-a972-b534f5280a37",
+  "createdAt": "2027-01-01T05:06:52.580Z"
+ },
+ {
+  "id": 21,
+  "showName": "premiere",
+  "version": 6,
+  "commandKey": "premiere-q3",
+  "actor": "director",
+  "role": "director",
+  "action": "queue",
+  "input": {
+   "key": "premiere-q3",
+   "action": "queue",
+   "target": [
+    8,
+    9
+   ],
+   "version": 5
+  },
+  "scoreHash": "2509eb7e20cecf72d6dc42366091736799006954c97ba96b638633c7888f235f",
+  "modelVersion": "naive-bayes-0691264cac",
+  "response": {
+   "show": "premiere",
+   "state": {
+    "beat": 2,
+    "loss": 758,
+    "pose": [
+     8,
+     9
+    ],
+    "used": true,
+    "score": "orbit",
+    "energy": 3,
+    "status": "Pending",
+    "history": [
+     {
+      "beat": 1,
+      "from": [
+       5,
+       12
+      ],
+      "loss": 482,
+      "pose": [
+       5,
+       9
+      ],
+      "stall": 0,
+      "energy": 2,
+      "target": [
+       8,
+       9
+      ]
+     },
+     {
+      "beat": 2,
+      "from": [
+       5,
+       9
+      ],
+      "loss": 276,
+      "pose": [
+       8,
+       9
+      ],
+      "stall": -1,
+      "energy": 1,
+      "target": [
+       8,
+       9
+      ]
+     }
+    ],
+    "pending": [
+     8,
+     9
+    ],
+    "scoreHash": "2509eb7e20cecf72d6dc42366091736799006954c97ba96b638633c7888f235f",
+    "modelVersion": "naive-bayes-0691264cac",
+    "followedPolicy": true
+   },
+   "version": 6,
+   "accepted": "queue"
+  },
+  "requestId": "b5ada143-e833-475d-9fb3-3be88f8fd12c",
+  "createdAt": "2027-01-01T05:06:52.585Z"
+ },
+ {
+  "id": 22,
+  "showName": "premiere",
+  "version": 7,
+  "commandKey": "premiere-r3",
+  "actor": "operator",
+  "role": "operator",
+  "action": "record",
+  "input": {
+   "key": "premiere-r3",
+   "stall": -1,
+   "action": "record",
+   "version": 6
+  },
+  "scoreHash": "2509eb7e20cecf72d6dc42366091736799006954c97ba96b638633c7888f235f",
+  "modelVersion": "naive-bayes-0691264cac",
+  "response": {
+   "show": "premiere",
+   "state": {
+    "beat": 3,
+    "loss": 1025,
+    "pose": [
+     8,
+     9
+    ],
+    "used": true,
+    "score": "orbit",
+    "energy": 3,
+    "status": "Live",
+    "history": [
+     {
+      "beat": 1,
+      "from": [
+       5,
+       12
+      ],
+      "loss": 482,
+      "pose": [
+       5,
+       9
+      ],
+      "stall": 0,
+      "energy": 2,
+      "target": [
+       8,
+       9
+      ]
+     },
+     {
+      "beat": 2,
+      "from": [
+       5,
+       9
+      ],
+      "loss": 276,
+      "pose": [
+       8,
+       9
+      ],
+      "stall": -1,
+      "energy": 1,
+      "target": [
+       8,
+       9
+      ]
+     },
+     {
+      "beat": 3,
+      "from": [
+       8,
+       9
+      ],
+      "loss": 267,
+      "pose": [
+       8,
+       9
+      ],
+      "stall": -1,
+      "energy": 0,
+      "target": [
+       8,
+       9
+      ]
+     }
+    ],
+    "pending": null,
+    "scoreHash": "2509eb7e20cecf72d6dc42366091736799006954c97ba96b638633c7888f235f",
+    "modelVersion": "naive-bayes-0691264cac",
+    "followedPolicy": true
+   },
+   "version": 7,
+   "accepted": "record"
+  },
+  "requestId": "c261325c-f8da-44f3-858e-76f35b3351bb",
+  "createdAt": "2027-01-01T05:06:52.591Z"
+ },
+ {
+  "id": 23,
+  "showName": "premiere",
+  "version": 8,
+  "commandKey": "premiere-q4",
+  "actor": "director",
+  "role": "director",
+  "action": "queue",
+  "input": {
+   "key": "premiere-q4",
+   "action": "queue",
+   "target": [
+    8,
+    9
+   ],
+   "version": 7
+  },
+  "scoreHash": "2509eb7e20cecf72d6dc42366091736799006954c97ba96b638633c7888f235f",
+  "modelVersion": "naive-bayes-0691264cac",
+  "response": {
+   "show": "premiere",
+   "state": {
+    "beat": 3,
+    "loss": 1025,
+    "pose": [
+     8,
+     9
+    ],
+    "used": true,
+    "score": "orbit",
+    "energy": 3,
+    "status": "Pending",
+    "history": [
+     {
+      "beat": 1,
+      "from": [
+       5,
+       12
+      ],
+      "loss": 482,
+      "pose": [
+       5,
+       9
+      ],
+      "stall": 0,
+      "energy": 2,
+      "target": [
+       8,
+       9
+      ]
+     },
+     {
+      "beat": 2,
+      "from": [
+       5,
+       9
+      ],
+      "loss": 276,
+      "pose": [
+       8,
+       9
+      ],
+      "stall": -1,
+      "energy": 1,
+      "target": [
+       8,
+       9
+      ]
+     },
+     {
+      "beat": 3,
+      "from": [
+       8,
+       9
+      ],
+      "loss": 267,
+      "pose": [
+       8,
+       9
+      ],
+      "stall": -1,
+      "energy": 0,
+      "target": [
+       8,
+       9
+      ]
+     }
+    ],
+    "pending": [
+     8,
+     9
+    ],
+    "scoreHash": "2509eb7e20cecf72d6dc42366091736799006954c97ba96b638633c7888f235f",
+    "modelVersion": "naive-bayes-0691264cac",
+    "followedPolicy": true
+   },
+   "version": 8,
+   "accepted": "queue"
+  },
+  "requestId": "6a8074be-4d41-40a3-9c2e-66b064a3e37f",
+  "createdAt": "2027-01-01T05:06:52.597Z"
+ },
+ {
+  "id": 24,
+  "showName": "premiere",
+  "version": 9,
+  "commandKey": "premiere-r4",
+  "actor": "operator",
+  "role": "operator",
+  "action": "record",
+  "input": {
+   "key": "premiere-r4",
+   "stall": -1,
+   "action": "record",
+   "version": 8
+  },
+  "scoreHash": "2509eb7e20cecf72d6dc42366091736799006954c97ba96b638633c7888f235f",
+  "modelVersion": "naive-bayes-0691264cac",
+  "response": {
+   "show": "premiere",
+   "state": {
+    "beat": 4,
+    "loss": 1315,
+    "pose": [
+     8,
+     9
+    ],
+    "used": true,
+    "score": "orbit",
+    "energy": 3,
+    "status": "Live",
+    "history": [
+     {
+      "beat": 1,
+      "from": [
+       5,
+       12
+      ],
+      "loss": 482,
+      "pose": [
+       5,
+       9
+      ],
+      "stall": 0,
+      "energy": 2,
+      "target": [
+       8,
+       9
+      ]
+     },
+     {
+      "beat": 2,
+      "from": [
+       5,
+       9
+      ],
+      "loss": 276,
+      "pose": [
+       8,
+       9
+      ],
+      "stall": -1,
+      "energy": 1,
+      "target": [
+       8,
+       9
+      ]
+     },
+     {
+      "beat": 3,
+      "from": [
+       8,
+       9
+      ],
+      "loss": 267,
+      "pose": [
+       8,
+       9
+      ],
+      "stall": -1,
+      "energy": 0,
+      "target": [
+       8,
+       9
+      ]
+     },
+     {
+      "beat": 4,
+      "from": [
+       8,
+       9
+      ],
+      "loss": 290,
+      "pose": [
+       8,
+       9
+      ],
+      "stall": -1,
+      "energy": 0,
+      "target": [
+       8,
+       9
+      ]
+     }
+    ],
+    "pending": null,
+    "scoreHash": "2509eb7e20cecf72d6dc42366091736799006954c97ba96b638633c7888f235f",
+    "modelVersion": "naive-bayes-0691264cac",
+    "followedPolicy": true
+   },
+   "version": 9,
+   "accepted": "record"
+  },
+  "requestId": "4dbdbe72-cf82-478d-9bc4-e9022bbe5bda",
+  "createdAt": "2027-01-01T05:06:52.601Z"
+ },
+ {
+  "id": 25,
+  "showName": "premiere",
+  "version": 10,
+  "commandKey": "premiere-q5",
+  "actor": "director",
+  "role": "director",
+  "action": "queue",
+  "input": {
+   "key": "premiere-q5",
+   "action": "queue",
+   "target": [
+    5,
+    9
+   ],
+   "version": 9
+  },
+  "scoreHash": "2509eb7e20cecf72d6dc42366091736799006954c97ba96b638633c7888f235f",
+  "modelVersion": "naive-bayes-0691264cac",
+  "response": {
+   "show": "premiere",
+   "state": {
+    "beat": 4,
+    "loss": 1315,
+    "pose": [
+     8,
+     9
+    ],
+    "used": true,
+    "score": "orbit",
+    "energy": 3,
+    "status": "Pending",
+    "history": [
+     {
+      "beat": 1,
+      "from": [
+       5,
+       12
+      ],
+      "loss": 482,
+      "pose": [
+       5,
+       9
+      ],
+      "stall": 0,
+      "energy": 2,
+      "target": [
+       8,
+       9
+      ]
+     },
+     {
+      "beat": 2,
+      "from": [
+       5,
+       9
+      ],
+      "loss": 276,
+      "pose": [
+       8,
+       9
+      ],
+      "stall": -1,
+      "energy": 1,
+      "target": [
+       8,
+       9
+      ]
+     },
+     {
+      "beat": 3,
+      "from": [
+       8,
+       9
+      ],
+      "loss": 267,
+      "pose": [
+       8,
+       9
+      ],
+      "stall": -1,
+      "energy": 0,
+      "target": [
+       8,
+       9
+      ]
+     },
+     {
+      "beat": 4,
+      "from": [
+       8,
+       9
+      ],
+      "loss": 290,
+      "pose": [
+       8,
+       9
+      ],
+      "stall": -1,
+      "energy": 0,
+      "target": [
+       8,
+       9
+      ]
+     }
+    ],
+    "pending": [
+     5,
+     9
+    ],
+    "scoreHash": "2509eb7e20cecf72d6dc42366091736799006954c97ba96b638633c7888f235f",
+    "modelVersion": "naive-bayes-0691264cac",
+    "followedPolicy": false
+   },
+   "version": 10,
+   "accepted": "queue"
+  },
+  "requestId": "b4405145-c437-4666-bfe1-18c4cbd9fb4e",
+  "createdAt": "2027-01-01T05:06:52.610Z"
+ },
+ {
+  "id": 26,
+  "showName": "premiere",
+  "version": 11,
+  "commandKey": "premiere-r5",
+  "actor": "operator",
+  "role": "operator",
+  "action": "record",
+  "input": {
+   "key": "premiere-r5",
+   "stall": -1,
+   "action": "record",
+   "version": 10
+  },
+  "scoreHash": "2509eb7e20cecf72d6dc42366091736799006954c97ba96b638633c7888f235f",
+  "modelVersion": "naive-bayes-0691264cac",
+  "response": {
+   "show": "premiere",
+   "state": {
+    "beat": 5,
+    "loss": 1616,
+    "pose": [
+     5,
+     9
+    ],
+    "used": true,
+    "score": "orbit",
+    "energy": 4,
+    "status": "Live",
+    "history": [
+     {
+      "beat": 1,
+      "from": [
+       5,
+       12
+      ],
+      "loss": 482,
+      "pose": [
+       5,
+       9
+      ],
+      "stall": 0,
+      "energy": 2,
+      "target": [
+       8,
+       9
+      ]
+     },
+     {
+      "beat": 2,
+      "from": [
+       5,
+       9
+      ],
+      "loss": 276,
+      "pose": [
+       8,
+       9
+      ],
+      "stall": -1,
+      "energy": 1,
+      "target": [
+       8,
+       9
+      ]
+     },
+     {
+      "beat": 3,
+      "from": [
+       8,
+       9
+      ],
+      "loss": 267,
+      "pose": [
+       8,
+       9
+      ],
+      "stall": -1,
+      "energy": 0,
+      "target": [
+       8,
+       9
+      ]
+     },
+     {
+      "beat": 4,
+      "from": [
+       8,
+       9
+      ],
+      "loss": 290,
+      "pose": [
+       8,
+       9
+      ],
+      "stall": -1,
+      "energy": 0,
+      "target": [
+       8,
+       9
+      ]
+     },
+     {
+      "beat": 5,
+      "from": [
+       8,
+       9
+      ],
+      "loss": 301,
+      "pose": [
+       5,
+       9
+      ],
+      "stall": -1,
+      "energy": 1,
+      "target": [
+       5,
+       9
+      ]
+     }
+    ],
+    "pending": null,
+    "scoreHash": "2509eb7e20cecf72d6dc42366091736799006954c97ba96b638633c7888f235f",
+    "modelVersion": "naive-bayes-0691264cac",
+    "followedPolicy": false
+   },
+   "version": 11,
+   "accepted": "record"
+  },
+  "requestId": "771aedc0-570e-463f-96a0-1afd81c0c8d0",
+  "createdAt": "2027-01-01T05:06:52.615Z"
+ },
+ {
+  "id": 27,
+  "showName": "premiere",
+  "version": 12,
+  "commandKey": "premiere-q6",
+  "actor": "director",
+  "role": "director",
+  "action": "queue",
+  "input": {
+   "key": "premiere-q6",
+   "action": "queue",
+   "target": [
+    5,
+    12
+   ],
+   "version": 11
+  },
+  "scoreHash": "2509eb7e20cecf72d6dc42366091736799006954c97ba96b638633c7888f235f",
+  "modelVersion": "naive-bayes-0691264cac",
+  "response": {
+   "show": "premiere",
+   "state": {
+    "beat": 5,
+    "loss": 1616,
+    "pose": [
+     5,
+     9
+    ],
+    "used": true,
+    "score": "orbit",
+    "energy": 4,
+    "status": "Pending",
+    "history": [
+     {
+      "beat": 1,
+      "from": [
+       5,
+       12
+      ],
+      "loss": 482,
+      "pose": [
+       5,
+       9
+      ],
+      "stall": 0,
+      "energy": 2,
+      "target": [
+       8,
+       9
+      ]
+     },
+     {
+      "beat": 2,
+      "from": [
+       5,
+       9
+      ],
+      "loss": 276,
+      "pose": [
+       8,
+       9
+      ],
+      "stall": -1,
+      "energy": 1,
+      "target": [
+       8,
+       9
+      ]
+     },
+     {
+      "beat": 3,
+      "from": [
+       8,
+       9
+      ],
+      "loss": 267,
+      "pose": [
+       8,
+       9
+      ],
+      "stall": -1,
+      "energy": 0,
+      "target": [
+       8,
+       9
+      ]
+     },
+     {
+      "beat": 4,
+      "from": [
+       8,
+       9
+      ],
+      "loss": 290,
+      "pose": [
+       8,
+       9
+      ],
+      "stall": -1,
+      "energy": 0,
+      "target": [
+       8,
+       9
+      ]
+     },
+     {
+      "beat": 5,
+      "from": [
+       8,
+       9
+      ],
+      "loss": 301,
+      "pose": [
+       5,
+       9
+      ],
+      "stall": -1,
+      "energy": 1,
+      "target": [
+       5,
+       9
+      ]
+     }
+    ],
+    "pending": [
+     5,
+     12
+    ],
+    "scoreHash": "2509eb7e20cecf72d6dc42366091736799006954c97ba96b638633c7888f235f",
+    "modelVersion": "naive-bayes-0691264cac",
+    "followedPolicy": false
+   },
+   "version": 12,
+   "accepted": "queue"
+  },
+  "requestId": "7fb4a900-9998-4152-86ec-331787135876",
+  "createdAt": "2027-01-01T05:06:52.620Z"
+ },
+ {
+  "id": 28,
+  "showName": "premiere",
+  "version": 13,
+  "commandKey": "premiere-r6",
+  "actor": "operator",
+  "role": "operator",
+  "action": "record",
+  "input": {
+   "key": "premiere-r6",
+   "stall": -1,
+   "action": "record",
+   "version": 12
+  },
+  "scoreHash": "2509eb7e20cecf72d6dc42366091736799006954c97ba96b638633c7888f235f",
+  "modelVersion": "naive-bayes-0691264cac",
+  "response": {
+   "show": "premiere",
+   "state": {
+    "beat": 6,
+    "loss": 2122,
+    "pose": [
+     5,
+     12
+    ],
+    "used": true,
+    "score": "orbit",
+    "energy": 5,
+    "status": "Live",
+    "history": [
+     {
+      "beat": 1,
+      "from": [
+       5,
+       12
+      ],
+      "loss": 482,
+      "pose": [
+       5,
+       9
+      ],
+      "stall": 0,
+      "energy": 2,
+      "target": [
+       8,
+       9
+      ]
+     },
+     {
+      "beat": 2,
+      "from": [
+       5,
+       9
+      ],
+      "loss": 276,
+      "pose": [
+       8,
+       9
+      ],
+      "stall": -1,
+      "energy": 1,
+      "target": [
+       8,
+       9
+      ]
+     },
+     {
+      "beat": 3,
+      "from": [
+       8,
+       9
+      ],
+      "loss": 267,
+      "pose": [
+       8,
+       9
+      ],
+      "stall": -1,
+      "energy": 0,
+      "target": [
+       8,
+       9
+      ]
+     },
+     {
+      "beat": 4,
+      "from": [
+       8,
+       9
+      ],
+      "loss": 290,
+      "pose": [
+       8,
+       9
+      ],
+      "stall": -1,
+      "energy": 0,
+      "target": [
+       8,
+       9
+      ]
+     },
+     {
+      "beat": 5,
+      "from": [
+       8,
+       9
+      ],
+      "loss": 301,
+      "pose": [
+       5,
+       9
+      ],
+      "stall": -1,
+      "energy": 1,
+      "target": [
+       5,
+       9
+      ]
+     },
+     {
+      "beat": 6,
+      "from": [
+       5,
+       9
+      ],
+      "loss": 506,
+      "pose": [
+       5,
+       12
+      ],
+      "stall": -1,
+      "energy": 1,
+      "target": [
+       5,
+       12
+      ]
+     }
+    ],
+    "pending": null,
+    "scoreHash": "2509eb7e20cecf72d6dc42366091736799006954c97ba96b638633c7888f235f",
+    "modelVersion": "naive-bayes-0691264cac",
+    "followedPolicy": false
+   },
+   "version": 13,
+   "accepted": "record"
+  },
+  "requestId": "5da6993e-ff5c-47ee-b271-cfa83f295e04",
+  "createdAt": "2027-01-01T05:06:52.625Z"
+ },
+ {
+  "id": 29,
+  "showName": "premiere",
+  "version": 14,
+  "commandKey": "premiere-submit",
+  "actor": "director",
+  "role": "director",
+  "action": "submit",
+  "input": {
+   "key": "premiere-submit",
+   "action": "submit",
+   "version": 13
+  },
+  "scoreHash": "2509eb7e20cecf72d6dc42366091736799006954c97ba96b638633c7888f235f",
+  "modelVersion": "naive-bayes-0691264cac",
+  "response": {
+   "show": "premiere",
+   "state": {
+    "beat": 6,
+    "loss": 2122,
+    "pose": [
+     5,
+     12
+    ],
+    "used": true,
+    "score": "orbit",
+    "energy": 5,
+    "status": "Review",
+    "history": [
+     {
+      "beat": 1,
+      "from": [
+       5,
+       12
+      ],
+      "loss": 482,
+      "pose": [
+       5,
+       9
+      ],
+      "stall": 0,
+      "energy": 2,
+      "target": [
+       8,
+       9
+      ]
+     },
+     {
+      "beat": 2,
+      "from": [
+       5,
+       9
+      ],
+      "loss": 276,
+      "pose": [
+       8,
+       9
+      ],
+      "stall": -1,
+      "energy": 1,
+      "target": [
+       8,
+       9
+      ]
+     },
+     {
+      "beat": 3,
+      "from": [
+       8,
+       9
+      ],
+      "loss": 267,
+      "pose": [
+       8,
+       9
+      ],
+      "stall": -1,
+      "energy": 0,
+      "target": [
+       8,
+       9
+      ]
+     },
+     {
+      "beat": 4,
+      "from": [
+       8,
+       9
+      ],
+      "loss": 290,
+      "pose": [
+       8,
+       9
+      ],
+      "stall": -1,
+      "energy": 0,
+      "target": [
+       8,
+       9
+      ]
+     },
+     {
+      "beat": 5,
+      "from": [
+       8,
+       9
+      ],
+      "loss": 301,
+      "pose": [
+       5,
+       9
+      ],
+      "stall": -1,
+      "energy": 1,
+      "target": [
+       5,
+       9
+      ]
+     },
+     {
+      "beat": 6,
+      "from": [
+       5,
+       9
+      ],
+      "loss": 506,
+      "pose": [
+       5,
+       12
+      ],
+      "stall": -1,
+      "energy": 1,
+      "target": [
+       5,
+       12
+      ]
+     }
+    ],
+    "pending": null,
+    "scoreHash": "2509eb7e20cecf72d6dc42366091736799006954c97ba96b638633c7888f235f",
+    "modelVersion": "naive-bayes-0691264cac",
+    "followedPolicy": false
+   },
+   "version": 14,
+   "accepted": "submit"
+  },
+  "requestId": "53f4c758-feb3-4660-846e-a3dcb2f8c7b1",
+  "createdAt": "2027-01-01T05:06:52.631Z"
+ },
+ {
+  "id": 30,
+  "showName": "premiere",
+  "version": 15,
+  "commandKey": "premiere-publish",
+  "actor": "critic",
+  "role": "critic",
+  "action": "publish",
+  "input": {
+   "key": "premiere-publish",
+   "action": "publish",
+   "version": 14
+  },
+  "scoreHash": "2509eb7e20cecf72d6dc42366091736799006954c97ba96b638633c7888f235f",
+  "modelVersion": "naive-bayes-0691264cac",
+  "response": {
+   "show": "premiere",
+   "state": {
+    "beat": 6,
+    "loss": 2122,
+    "pose": [
+     5,
+     12
+    ],
+    "used": true,
+    "score": "orbit",
+    "energy": 5,
+    "status": "Published",
+    "history": [
+     {
+      "beat": 1,
+      "from": [
+       5,
+       12
+      ],
+      "loss": 482,
+      "pose": [
+       5,
+       9
+      ],
+      "stall": 0,
+      "energy": 2,
+      "target": [
+       8,
+       9
+      ]
+     },
+     {
+      "beat": 2,
+      "from": [
+       5,
+       9
+      ],
+      "loss": 276,
+      "pose": [
+       8,
+       9
+      ],
+      "stall": -1,
+      "energy": 1,
+      "target": [
+       8,
+       9
+      ]
+     },
+     {
+      "beat": 3,
+      "from": [
+       8,
+       9
+      ],
+      "loss": 267,
+      "pose": [
+       8,
+       9
+      ],
+      "stall": -1,
+      "energy": 0,
+      "target": [
+       8,
+       9
+      ]
+     },
+     {
+      "beat": 4,
+      "from": [
+       8,
+       9
+      ],
+      "loss": 290,
+      "pose": [
+       8,
+       9
+      ],
+      "stall": -1,
+      "energy": 0,
+      "target": [
+       8,
+       9
+      ]
+     },
+     {
+      "beat": 5,
+      "from": [
+       8,
+       9
+      ],
+      "loss": 301,
+      "pose": [
+       5,
+       9
+      ],
+      "stall": -1,
+      "energy": 1,
+      "target": [
+       5,
+       9
+      ]
+     },
+     {
+      "beat": 6,
+      "from": [
+       5,
+       9
+      ],
+      "loss": 506,
+      "pose": [
+       5,
+       12
+      ],
+      "stall": -1,
+      "energy": 1,
+      "target": [
+       5,
+       12
+      ]
+     }
+    ],
+    "pending": null,
+    "scoreHash": "2509eb7e20cecf72d6dc42366091736799006954c97ba96b638633c7888f235f",
+    "modelVersion": "naive-bayes-0691264cac",
+    "followedPolicy": false
+   },
+   "version": 15,
+   "accepted": "publish"
+  },
+  "requestId": "191c908b-f080-48ae-a35a-26f20c6113fb",
+  "createdAt": "2027-01-01T05:06:52.637Z"
+ }
+]

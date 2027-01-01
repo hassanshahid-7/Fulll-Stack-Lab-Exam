@@ -1,0 +1,5 @@
+# Sandbox drill 2026-12-31T20:30:06-08:00: two API processes, one PostgreSQL, one Redis (no NGINX/Docker)
+same historical read on both replicas: true api api2
+token from replica A used on B: 200
+after sign-out on A, B answers: 401
+Redis down: command status 200 | read status 200 x-cache BYPASS

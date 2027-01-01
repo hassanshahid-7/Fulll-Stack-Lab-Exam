@@ -1,0 +1,17 @@
+# Backup, restore into a separate database, replay
+{
+  "show": "premiere",
+  "versions": 15,
+  "agrees": true,
+  "earliestDivergence": null,
+  "final": {
+    "status": "Published",
+    "beat": 6,
+    "pose": [
+      5,
+      12
+    ],
+    "energy": 5,
+    "loss": 2122
+  }
+}

@@ -1,0 +1,99 @@
+newman
+
+Parallax
+
+→ login director
+  POST http://localhost:8080/login [200 OK, 592B, 18ms]
+  ✓  200
+
+→ login operator
+  POST http://localhost:8080/login [200 OK, 592B, 3ms]
+  ✓  200
+
+→ login critic
+  POST http://localhost:8080/login [200 OK, 584B, 5ms]
+  ✓  200
+
+→ list scores
+  GET http://localhost:8080/scores [200 OK, 2.85kB, 4ms]
+  ✓  200
+
+→ analysis
+  POST http://localhost:8080/analysis [200 OK, 802B, 35ms]
+  ✓  200
+
+→ plan
+  POST http://localhost:8080/plan [200 OK, 1.27kB, 4ms]
+  ✓  200
+
+→ open show
+  POST http://localhost:8080/shows/pm-1798780035711/events [200 OK, 634B, 6ms]
+  ✓  200
+
+→ read show
+  GET http://localhost:8080/shows/pm-1798780035711 [200 OK, 1.62kB, 6ms]
+  ✓  200
+
+→ queue
+  POST http://localhost:8080/shows/pm-1798780035711/events [200 OK, 639B, 7ms]
+  ✓  200
+
+→ record (operator)
+  POST http://localhost:8080/shows/pm-1798780035711/events [200 OK, 722B, 7ms]
+  ✓  200
+
+→ events
+  GET http://localhost:8080/shows/pm-1798780035711/events [200 OK, 2.61kB, 23ms]
+  ✓  200
+
+→ historical version
+  GET http://localhost:8080/shows/pm-1798780035711?version=2 [200 OK, 1.62kB, 5ms]
+  ✓  200
+
+→ check (private preview)
+  POST http://localhost:8080/check [200 OK, 858B, 5ms]
+  ✓  answered
+
+→ forbidden: critic opens
+  POST http://localhost:8080/shows/pm-1798780035711/events [403 Forbidden, 449B, 3ms]
+  ✓  403
+
+→ smallest concession
+  POST http://localhost:8080/edits [200 OK, 771B, 34ms]
+  ✓  200
+
+→ model predict
+  POST http://localhost:8080/model/predict [200 OK, 386B, 3ms]
+  ✓  200
+
+→ report
+  GET http://localhost:8080/shows/pm-1798780035711/report [200 OK, 2.21kB, 7ms]
+  ✓  200
+
+→ certificate
+  GET http://localhost:8080/certificates/orbit [200 OK, 3.34kB, 4ms]
+  ✓  200
+
+→ logout director
+  POST http://localhost:8080/logout [204 No Content, 207B, 3ms]
+  ✓  204
+
+┌─────────────────────────┬─────────────────┬─────────────────┐
+│                         │        executed │          failed │
+├─────────────────────────┼─────────────────┼─────────────────┤
+│              iterations │               1 │               0 │
+├─────────────────────────┼─────────────────┼─────────────────┤
+│                requests │              19 │               0 │
+├─────────────────────────┼─────────────────┼─────────────────┤
+│            test-scripts │              19 │               0 │
+├─────────────────────────┼─────────────────┼─────────────────┤
+│      prerequest-scripts │               0 │               0 │
+├─────────────────────────┼─────────────────┼─────────────────┤
+│              assertions │              19 │               0 │
+├─────────────────────────┴─────────────────┴─────────────────┤
+│ total run duration: 435ms                                   │
+├─────────────────────────────────────────────────────────────┤
+│ total data received: 16.92kB (approx)                       │
+├─────────────────────────────────────────────────────────────┤
+│ average response time: 9ms [min: 3ms, max: 35ms, s.d.: 9ms] │
+└─────────────────────────────────────────────────────────────┘

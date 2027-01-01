@@ -1,0 +1,10 @@
+v1 rows: [ { show_name: 'legacy', version: 1, command_key: 'k' } ]
+applied: [ 'RequestId1700000100000', 'BoundScore1700000200000' ]
+after upgrade: [
+  {
+    show_name: 'legacy',
+    version: 1,
+    command_key: 'k',
+    request_id: 'pre-upgrade'
+  }
+]

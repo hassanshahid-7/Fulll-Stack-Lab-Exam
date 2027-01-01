@@ -1,0 +1,15 @@
+encore-open open 200 api1 v1 Live
+encore-q1 queue 200 api1 v2 Pending
+encore-r1 record 200 api1 v3 Live
+encore-q2 queue 200 api1 v4 Pending
+encore-r2 record 200 api1 v5 Live
+encore-q3 queue 200 api1 v6 Pending
+encore-r3 record 200 api1 v7 Live
+encore-q4 queue 200 api1 v8 Pending
+encore-r4 record 200 api1 v9 Live
+encore-q5 queue 200 api1 v10 Pending
+encore-r5 record 200 api1 v11 Live
+encore-q6 queue 200 api1 v12 Pending
+encore-r6 record 200 api1 v13 Live
+encore-submit submit 200 api1 v14 Review
+encore-publish publish 200 api1 v15 Published

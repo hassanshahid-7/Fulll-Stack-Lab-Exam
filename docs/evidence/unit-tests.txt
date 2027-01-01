@@ -1,0 +1,194 @@
+
+> parallax@1.0.0 test
+> node --import tsx --test tests/unit/*.test.ts
+
+TAP version 13
+# Subtest: projections of cell 13 (x1 y1 z1)
+ok 1 - projections of cell 13 (x1 y1 z1)
+  ---
+  duration_ms: 2.934547
+  type: 'test'
+  ...
+# Subtest: cubes on one ray cast a single dark pixel
+ok 2 - cubes on one ray cast a single dark pixel
+  ---
+  duration_ms: 0.144416
+  type: 'test'
+  ...
+# Subtest: caretaker: the union shows the seal although neither frame does
+ok 3 - caretaker: the union shows the seal although neither frame does
+  ---
+  duration_ms: 0.187017
+  type: 'test'
+  ...
+# Subtest: caretaker: with A stalled there is no breach
+ok 4 - caretaker: with A stalled there is no breach
+  ---
+  duration_ms: 0.087789
+  type: 'test'
+  ...
+# Subtest: exchange of positions is rejected
+ok 5 - exchange of positions is rejected
+  ---
+  duration_ms: 0.266581
+  type: 'test'
+  ...
+# Subtest: following into a vacated cell is legal
+ok 6 - following into a vacated cell is legal
+  ---
+  duration_ms: 0.098199
+  type: 'test'
+  ...
+# Subtest: duplicate destination, diagonal and third mover are rejected
+ok 7 - duplicate destination, diagonal and third mover are rejected
+  ---
+  duration_ms: 0.095586
+  type: 'test'
+  ...
+# Subtest: blocked cells and lattice bounds are enforced
+ok 8 - blocked cells and lattice bounds are enforced
+  ---
+  duration_ms: 0.06074
+  type: 'test'
+  ...
+# Subtest: a stall that causes a collision makes the instruction unusable
+ok 9 - a stall that causes a collision makes the instruction unusable
+  ---
+  duration_ms: 1.930965
+  type: 'test'
+  ...
+# Subtest: energy: horizontal 1, vertical 2, charged for the request
+ok 10 - energy: horizontal 1, vertical 2, charged for the request
+  ---
+  duration_ms: 0.250313
+  type: 'test'
+  ...
+# Subtest: stall changes focus but not requested movers
+ok 11 - stall changes focus but not requested movers
+  ---
+  duration_ms: 0.101696
+  type: 'test'
+  ...
+# Subtest: loss rounds halves upward
+ok 12 - loss rounds halves upward
+  ---
+  duration_ms: 0.091499
+  type: 'test'
+  ...
+# Subtest: logistic prediction matches a hand calculation
+ok 13 - logistic prediction matches a hand calculation
+  ---
+  duration_ms: 0.155095
+  type: 'test'
+  ...
+# Subtest: score validation reports duplicates and unknown fields
+ok 14 - score validation reports duplicates and unknown fields
+  ---
+  duration_ms: 0.654409
+  type: 'test'
+  ...
+# Subtest: score limits: beats, cubes and blocked cells
+ok 15 - score limits: beats, cubes and blocked cells
+  ---
+  duration_ms: 0.093591
+  type: 'test'
+  ...
+# Subtest: an unattainable cue is well formed and reaches feasibility
+ok 16 - an unattainable cue is well formed and reaches feasibility
+  ---
+  duration_ms: 0.389189
+  type: 'test'
+  ...
+# Subtest: placements keep labelled and occupied counts apart
+ok 17 - placements keep labelled and occupied counts apart
+  ---
+  duration_ms: 2.126549
+  type: 'test'
+  ...
+# Subtest: opening with an immediate seal is refuted
+ok 18 - opening with an immediate seal is refuted
+  ---
+  duration_ms: 0.590369
+  type: 'test'
+  ...
+# Subtest: orbit: success certificate passes the independent verifier (optimality included)
+ok 19 - orbit: success certificate passes the independent verifier (optimality included)
+  ---
+  duration_ms: 25.493616
+  type: 'test'
+  ...
+# Subtest: tide: success certificate passes the independent verifier (optimality included)
+ok 20 - tide: success certificate passes the independent verifier (optimality included)
+  ---
+  duration_ms: 348.568608
+  type: 'test'
+  ...
+# Subtest: seeded small shows: planner and independent optimiser agree
+ok 21 - seeded small shows: planner and independent optimiser agree
+  ---
+  duration_ms: 11.879824
+  type: 'test'
+  ...
+# Subtest: tamper: altered value is rejected
+ok 22 - tamper: altered value is rejected
+  ---
+  duration_ms: 0.783579
+  type: 'test'
+  ...
+# Subtest: tamper: a removed outcome is an absent branch
+ok 23 - tamper: a removed outcome is an absent branch
+  ---
+  duration_ms: 0.384054
+  type: 'test'
+  ...
+# Subtest: tamper: an unreachable node is rejected
+ok 24 - tamper: an unreachable node is rejected
+  ---
+  duration_ms: 0.796528
+  type: 'test'
+  ...
+# Subtest: failure certificate verifies and a missing refutation is rejected
+ok 25 - failure certificate verifies and a missing refutation is rejected
+  ---
+  duration_ms: 1.210879
+  type: 'test'
+  ...
+# Subtest: minimum edits: proposal is guaranteed and no earlier single toggle works
+ok 26 - minimum edits: proposal is guaranteed and no earlier single toggle works
+  ---
+  duration_ms: 43.122283
+  type: 'test'
+  ...
+# Subtest: uninterrupted feasibility and distance director run on the public scores
+ok 27 - uninterrupted feasibility and distance director run on the public scores
+  ---
+  duration_ms: 19.733451
+  type: 'test'
+  ...
+# Subtest: tamper: a forged worst path or uninterrupted total is rejected
+ok 28 - tamper: a forged worst path or uninterrupted total is rejected
+  ---
+  duration_ms: 1.529588
+  type: 'test'
+  ...
+# Subtest: cue spellings are read the same way by the engine and the verifier
+ok 29 - cue spellings are read the same way by the engine and the verifier
+  ---
+  duration_ms: 41.038007
+  type: 'test'
+  ...
+# Subtest: a cue that gives its pixels twice is refused
+ok 30 - a cue that gives its pixels twice is refused
+  ---
+  duration_ms: 0.246198
+  type: 'test'
+  ...
+1..30
+# tests 30
+# suites 0
+# pass 30
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 675.554542

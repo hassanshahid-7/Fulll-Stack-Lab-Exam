@@ -1,0 +1,17 @@
+{
+  "show": "encore",
+  "versions": 15,
+  "agrees": true,
+  "earliestDivergence": null,
+  "final": {
+    "status": "Published",
+    "beat": 6,
+    "pose": [
+      1,
+      13,
+      0
+    ],
+    "energy": 11,
+    "loss": 1974
+  }
+}

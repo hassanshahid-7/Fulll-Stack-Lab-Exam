@@ -1,0 +1,15 @@
+premiere-open open 200 api1 v1 Live
+premiere-q1 queue 200 api1 v2 Pending
+premiere-r1 record 200 api1 v3 Live
+premiere-q2 queue 200 api1 v4 Pending
+premiere-r2 record 200 api1 v5 Live
+premiere-q3 queue 200 api1 v6 Pending
+premiere-r3 record 200 api1 v7 Live
+premiere-q4 queue 200 api1 v8 Pending
+premiere-r4 record 200 api1 v9 Live
+premiere-q5 queue 200 api1 v10 Pending
+premiere-r5 record 200 api1 v11 Live
+premiere-q6 queue 200 api1 v12 Pending
+premiere-r6 record 200 api1 v13 Live
+premiere-submit submit 200 api1 v14 Review
+premiere-publish publish 200 api1 v15 Published

@@ -1,0 +1,11 @@
+
+Running 6 tests using 1 worker
+
+  ✓  1 tests/e2e/journeys.spec.ts:12:1 › director opens and queues; operator records from a separate browser; director sees it live (2.7s)
+  ✓  2 tests/e2e/journeys.spec.ts:24:1 › a pinned historical view stays pinned, disables commands and survives reload (420ms)
+  ✓  3 tests/e2e/journeys.spec.ts:34:1 › private preview leaves the version unchanged and sign-out returns to the login form (385ms)
+  ✓  4 tests/e2e/journeys.spec.ts:45:1 › a wall mark names its cubes and replay shows the totals of the chosen beat (326ms)
+  ✓  5 tests/e2e/journeys.spec.ts:58:1 › director moves a cue, sees the failure, accepts the concession and opens the linked show (1.4s)
+  ✓  6 tests/e2e/journeys.spec.ts:73:1 › the light theme is remembered after a reload (352ms)
+
+  6 passed (6.3s)

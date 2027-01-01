@@ -1,0 +1,1699 @@
+[
+ {
+  "id": 31,
+  "showName": "encore",
+  "version": 1,
+  "commandKey": "encore-open",
+  "actor": "director",
+  "role": "director",
+  "action": "open",
+  "input": {
+   "key": "encore-open",
+   "score": "tide",
+   "action": "open",
+   "version": 0
+  },
+  "scoreHash": "e7a21b229c21770b7559d52b2fb94c67630d134db27c5a598dc34da737e22431",
+  "modelVersion": "naive-bayes-0691264cac",
+  "response": {
+   "show": "encore",
+   "state": {
+    "beat": 0,
+    "loss": 0,
+    "pose": [
+     1,
+     13,
+     0
+    ],
+    "used": false,
+    "score": "tide",
+    "energy": 0,
+    "status": "Live",
+    "history": [],
+    "pending": null,
+    "scoreHash": "e7a21b229c21770b7559d52b2fb94c67630d134db27c5a598dc34da737e22431",
+    "modelVersion": "naive-bayes-0691264cac",
+    "followedPolicy": true
+   },
+   "version": 1,
+   "accepted": "open"
+  },
+  "requestId": "1797f92a-0309-46fd-bb60-1229376ef244",
+  "createdAt": "2027-01-01T05:06:53.116Z"
+ },
+ {
+  "id": 32,
+  "showName": "encore",
+  "version": 2,
+  "commandKey": "encore-q1",
+  "actor": "director",
+  "role": "director",
+  "action": "queue",
+  "input": {
+   "key": "encore-q1",
+   "action": "queue",
+   "target": [
+    1,
+    16,
+    3
+   ],
+   "version": 1
+  },
+  "scoreHash": "e7a21b229c21770b7559d52b2fb94c67630d134db27c5a598dc34da737e22431",
+  "modelVersion": "naive-bayes-0691264cac",
+  "response": {
+   "show": "encore",
+   "state": {
+    "beat": 0,
+    "loss": 0,
+    "pose": [
+     1,
+     13,
+     0
+    ],
+    "used": false,
+    "score": "tide",
+    "energy": 0,
+    "status": "Pending",
+    "history": [],
+    "pending": [
+     1,
+     16,
+     3
+    ],
+    "scoreHash": "e7a21b229c21770b7559d52b2fb94c67630d134db27c5a598dc34da737e22431",
+    "modelVersion": "naive-bayes-0691264cac",
+    "followedPolicy": false
+   },
+   "version": 2,
+   "accepted": "queue"
+  },
+  "requestId": "64ce4ae1-1842-4bb7-b3e6-e7c7f3e517cd",
+  "createdAt": "2027-01-01T05:06:53.273Z"
+ },
+ {
+  "id": 33,
+  "showName": "encore",
+  "version": 3,
+  "commandKey": "encore-r1",
+  "actor": "operator",
+  "role": "operator",
+  "action": "record",
+  "input": {
+   "key": "encore-r1",
+   "stall": 1,
+   "action": "record",
+   "version": 2
+  },
+  "scoreHash": "e7a21b229c21770b7559d52b2fb94c67630d134db27c5a598dc34da737e22431",
+  "modelVersion": "naive-bayes-0691264cac",
+  "response": {
+   "show": "encore",
+   "state": {
+    "beat": 1,
+    "loss": 326,
+    "pose": [
+     1,
+     13,
+     3
+    ],
+    "used": true,
+    "score": "tide",
+    "energy": 2,
+    "status": "Live",
+    "history": [
+     {
+      "beat": 1,
+      "from": [
+       1,
+       13,
+       0
+      ],
+      "loss": 326,
+      "pose": [
+       1,
+       13,
+       3
+      ],
+      "stall": 1,
+      "energy": 2,
+      "target": [
+       1,
+       16,
+       3
+      ]
+     }
+    ],
+    "pending": null,
+    "scoreHash": "e7a21b229c21770b7559d52b2fb94c67630d134db27c5a598dc34da737e22431",
+    "modelVersion": "naive-bayes-0691264cac",
+    "followedPolicy": false
+   },
+   "version": 3,
+   "accepted": "record"
+  },
+  "requestId": "98d3702e-491c-41bc-8615-9ccf3b6b154c",
+  "createdAt": "2027-01-01T05:06:53.291Z"
+ },
+ {
+  "id": 34,
+  "showName": "encore",
+  "version": 4,
+  "commandKey": "encore-q2",
+  "actor": "director",
+  "role": "director",
+  "action": "queue",
+  "input": {
+   "key": "encore-q2",
+   "action": "queue",
+   "target": [
+    1,
+    4,
+    3
+   ],
+   "version": 3
+  },
+  "scoreHash": "e7a21b229c21770b7559d52b2fb94c67630d134db27c5a598dc34da737e22431",
+  "modelVersion": "naive-bayes-0691264cac",
+  "response": {
+   "show": "encore",
+   "state": {
+    "beat": 1,
+    "loss": 326,
+    "pose": [
+     1,
+     13,
+     3
+    ],
+    "used": true,
+    "score": "tide",
+    "energy": 2,
+    "status": "Pending",
+    "history": [
+     {
+      "beat": 1,
+      "from": [
+       1,
+       13,
+       0
+      ],
+      "loss": 326,
+      "pose": [
+       1,
+       13,
+       3
+      ],
+      "stall": 1,
+      "energy": 2,
+      "target": [
+       1,
+       16,
+       3
+      ]
+     }
+    ],
+    "pending": [
+     1,
+     4,
+     3
+    ],
+    "scoreHash": "e7a21b229c21770b7559d52b2fb94c67630d134db27c5a598dc34da737e22431",
+    "modelVersion": "naive-bayes-0691264cac",
+    "followedPolicy": false
+   },
+   "version": 4,
+   "accepted": "queue"
+  },
+  "requestId": "f180b457-7eae-4e9a-92ee-fcdcea8a663f",
+  "createdAt": "2027-01-01T05:06:53.297Z"
+ },
+ {
+  "id": 35,
+  "showName": "encore",
+  "version": 5,
+  "commandKey": "encore-r2",
+  "actor": "operator",
+  "role": "operator",
+  "action": "record",
+  "input": {
+   "key": "encore-r2",
+   "stall": -1,
+   "action": "record",
+   "version": 4
+  },
+  "scoreHash": "e7a21b229c21770b7559d52b2fb94c67630d134db27c5a598dc34da737e22431",
+  "modelVersion": "naive-bayes-0691264cac",
+  "response": {
+   "show": "encore",
+   "state": {
+    "beat": 2,
+    "loss": 652,
+    "pose": [
+     1,
+     4,
+     3
+    ],
+    "used": true,
+    "score": "tide",
+    "energy": 4,
+    "status": "Live",
+    "history": [
+     {
+      "beat": 1,
+      "from": [
+       1,
+       13,
+       0
+      ],
+      "loss": 326,
+      "pose": [
+       1,
+       13,
+       3
+      ],
+      "stall": 1,
+      "energy": 2,
+      "target": [
+       1,
+       16,
+       3
+      ]
+     },
+     {
+      "beat": 2,
+      "from": [
+       1,
+       13,
+       3
+      ],
+      "loss": 326,
+      "pose": [
+       1,
+       4,
+       3
+      ],
+      "stall": -1,
+      "energy": 2,
+      "target": [
+       1,
+       4,
+       3
+      ]
+     }
+    ],
+    "pending": null,
+    "scoreHash": "e7a21b229c21770b7559d52b2fb94c67630d134db27c5a598dc34da737e22431",
+    "modelVersion": "naive-bayes-0691264cac",
+    "followedPolicy": false
+   },
+   "version": 5,
+   "accepted": "record"
+  },
+  "requestId": "71c96479-321c-4991-b73a-8d00cc2bc6d5",
+  "createdAt": "2027-01-01T05:06:53.303Z"
+ },
+ {
+  "id": 36,
+  "showName": "encore",
+  "version": 6,
+  "commandKey": "encore-q3",
+  "actor": "director",
+  "role": "director",
+  "action": "queue",
+  "input": {
+   "key": "encore-q3",
+   "action": "queue",
+   "target": [
+    4,
+    7,
+    3
+   ],
+   "version": 5
+  },
+  "scoreHash": "e7a21b229c21770b7559d52b2fb94c67630d134db27c5a598dc34da737e22431",
+  "modelVersion": "naive-bayes-0691264cac",
+  "response": {
+   "show": "encore",
+   "state": {
+    "beat": 2,
+    "loss": 652,
+    "pose": [
+     1,
+     4,
+     3
+    ],
+    "used": true,
+    "score": "tide",
+    "energy": 4,
+    "status": "Pending",
+    "history": [
+     {
+      "beat": 1,
+      "from": [
+       1,
+       13,
+       0
+      ],
+      "loss": 326,
+      "pose": [
+       1,
+       13,
+       3
+      ],
+      "stall": 1,
+      "energy": 2,
+      "target": [
+       1,
+       16,
+       3
+      ]
+     },
+     {
+      "beat": 2,
+      "from": [
+       1,
+       13,
+       3
+      ],
+      "loss": 326,
+      "pose": [
+       1,
+       4,
+       3
+      ],
+      "stall": -1,
+      "energy": 2,
+      "target": [
+       1,
+       4,
+       3
+      ]
+     }
+    ],
+    "pending": [
+     4,
+     7,
+     3
+    ],
+    "scoreHash": "e7a21b229c21770b7559d52b2fb94c67630d134db27c5a598dc34da737e22431",
+    "modelVersion": "naive-bayes-0691264cac",
+    "followedPolicy": false
+   },
+   "version": 6,
+   "accepted": "queue"
+  },
+  "requestId": "090e0885-1e42-419c-a1e4-49bb79c47672",
+  "createdAt": "2027-01-01T05:06:53.328Z"
+ },
+ {
+  "id": 37,
+  "showName": "encore",
+  "version": 7,
+  "commandKey": "encore-r3",
+  "actor": "operator",
+  "role": "operator",
+  "action": "record",
+  "input": {
+   "key": "encore-r3",
+   "stall": -1,
+   "action": "record",
+   "version": 6
+  },
+  "scoreHash": "e7a21b229c21770b7559d52b2fb94c67630d134db27c5a598dc34da737e22431",
+  "modelVersion": "naive-bayes-0691264cac",
+  "response": {
+   "show": "encore",
+   "state": {
+    "beat": 3,
+    "loss": 956,
+    "pose": [
+     4,
+     7,
+     3
+    ],
+    "used": true,
+    "score": "tide",
+    "energy": 6,
+    "status": "Live",
+    "history": [
+     {
+      "beat": 1,
+      "from": [
+       1,
+       13,
+       0
+      ],
+      "loss": 326,
+      "pose": [
+       1,
+       13,
+       3
+      ],
+      "stall": 1,
+      "energy": 2,
+      "target": [
+       1,
+       16,
+       3
+      ]
+     },
+     {
+      "beat": 2,
+      "from": [
+       1,
+       13,
+       3
+      ],
+      "loss": 326,
+      "pose": [
+       1,
+       4,
+       3
+      ],
+      "stall": -1,
+      "energy": 2,
+      "target": [
+       1,
+       4,
+       3
+      ]
+     },
+     {
+      "beat": 3,
+      "from": [
+       1,
+       4,
+       3
+      ],
+      "loss": 304,
+      "pose": [
+       4,
+       7,
+       3
+      ],
+      "stall": -1,
+      "energy": 2,
+      "target": [
+       4,
+       7,
+       3
+      ]
+     }
+    ],
+    "pending": null,
+    "scoreHash": "e7a21b229c21770b7559d52b2fb94c67630d134db27c5a598dc34da737e22431",
+    "modelVersion": "naive-bayes-0691264cac",
+    "followedPolicy": false
+   },
+   "version": 7,
+   "accepted": "record"
+  },
+  "requestId": "d4f868ff-0e82-40b0-8306-08e162687ed7",
+  "createdAt": "2027-01-01T05:06:53.338Z"
+ },
+ {
+  "id": 38,
+  "showName": "encore",
+  "version": 8,
+  "commandKey": "encore-q4",
+  "actor": "director",
+  "role": "director",
+  "action": "queue",
+  "input": {
+   "key": "encore-q4",
+   "action": "queue",
+   "target": [
+    1,
+    4,
+    3
+   ],
+   "version": 7
+  },
+  "scoreHash": "e7a21b229c21770b7559d52b2fb94c67630d134db27c5a598dc34da737e22431",
+  "modelVersion": "naive-bayes-0691264cac",
+  "response": {
+   "show": "encore",
+   "state": {
+    "beat": 3,
+    "loss": 956,
+    "pose": [
+     4,
+     7,
+     3
+    ],
+    "used": true,
+    "score": "tide",
+    "energy": 6,
+    "status": "Pending",
+    "history": [
+     {
+      "beat": 1,
+      "from": [
+       1,
+       13,
+       0
+      ],
+      "loss": 326,
+      "pose": [
+       1,
+       13,
+       3
+      ],
+      "stall": 1,
+      "energy": 2,
+      "target": [
+       1,
+       16,
+       3
+      ]
+     },
+     {
+      "beat": 2,
+      "from": [
+       1,
+       13,
+       3
+      ],
+      "loss": 326,
+      "pose": [
+       1,
+       4,
+       3
+      ],
+      "stall": -1,
+      "energy": 2,
+      "target": [
+       1,
+       4,
+       3
+      ]
+     },
+     {
+      "beat": 3,
+      "from": [
+       1,
+       4,
+       3
+      ],
+      "loss": 304,
+      "pose": [
+       4,
+       7,
+       3
+      ],
+      "stall": -1,
+      "energy": 2,
+      "target": [
+       4,
+       7,
+       3
+      ]
+     }
+    ],
+    "pending": [
+     1,
+     4,
+     3
+    ],
+    "scoreHash": "e7a21b229c21770b7559d52b2fb94c67630d134db27c5a598dc34da737e22431",
+    "modelVersion": "naive-bayes-0691264cac",
+    "followedPolicy": false
+   },
+   "version": 8,
+   "accepted": "queue"
+  },
+  "requestId": "0cde05a3-4828-499a-95ec-d41bfc127196",
+  "createdAt": "2027-01-01T05:06:53.343Z"
+ },
+ {
+  "id": 39,
+  "showName": "encore",
+  "version": 9,
+  "commandKey": "encore-r4",
+  "actor": "operator",
+  "role": "operator",
+  "action": "record",
+  "input": {
+   "key": "encore-r4",
+   "stall": -1,
+   "action": "record",
+   "version": 8
+  },
+  "scoreHash": "e7a21b229c21770b7559d52b2fb94c67630d134db27c5a598dc34da737e22431",
+  "modelVersion": "naive-bayes-0691264cac",
+  "response": {
+   "show": "encore",
+   "state": {
+    "beat": 4,
+    "loss": 1513,
+    "pose": [
+     1,
+     4,
+     3
+    ],
+    "used": true,
+    "score": "tide",
+    "energy": 8,
+    "status": "Live",
+    "history": [
+     {
+      "beat": 1,
+      "from": [
+       1,
+       13,
+       0
+      ],
+      "loss": 326,
+      "pose": [
+       1,
+       13,
+       3
+      ],
+      "stall": 1,
+      "energy": 2,
+      "target": [
+       1,
+       16,
+       3
+      ]
+     },
+     {
+      "beat": 2,
+      "from": [
+       1,
+       13,
+       3
+      ],
+      "loss": 326,
+      "pose": [
+       1,
+       4,
+       3
+      ],
+      "stall": -1,
+      "energy": 2,
+      "target": [
+       1,
+       4,
+       3
+      ]
+     },
+     {
+      "beat": 3,
+      "from": [
+       1,
+       4,
+       3
+      ],
+      "loss": 304,
+      "pose": [
+       4,
+       7,
+       3
+      ],
+      "stall": -1,
+      "energy": 2,
+      "target": [
+       4,
+       7,
+       3
+      ]
+     },
+     {
+      "beat": 4,
+      "from": [
+       4,
+       7,
+       3
+      ],
+      "loss": 557,
+      "pose": [
+       1,
+       4,
+       3
+      ],
+      "stall": -1,
+      "energy": 2,
+      "target": [
+       1,
+       4,
+       3
+      ]
+     }
+    ],
+    "pending": null,
+    "scoreHash": "e7a21b229c21770b7559d52b2fb94c67630d134db27c5a598dc34da737e22431",
+    "modelVersion": "naive-bayes-0691264cac",
+    "followedPolicy": false
+   },
+   "version": 9,
+   "accepted": "record"
+  },
+  "requestId": "41e344cb-575b-4d42-a714-e02a83184c7f",
+  "createdAt": "2027-01-01T05:06:53.348Z"
+ },
+ {
+  "id": 40,
+  "showName": "encore",
+  "version": 10,
+  "commandKey": "encore-q5",
+  "actor": "director",
+  "role": "director",
+  "action": "queue",
+  "input": {
+   "key": "encore-q5",
+   "action": "queue",
+   "target": [
+    1,
+    4,
+    0
+   ],
+   "version": 9
+  },
+  "scoreHash": "e7a21b229c21770b7559d52b2fb94c67630d134db27c5a598dc34da737e22431",
+  "modelVersion": "naive-bayes-0691264cac",
+  "response": {
+   "show": "encore",
+   "state": {
+    "beat": 4,
+    "loss": 1513,
+    "pose": [
+     1,
+     4,
+     3
+    ],
+    "used": true,
+    "score": "tide",
+    "energy": 8,
+    "status": "Pending",
+    "history": [
+     {
+      "beat": 1,
+      "from": [
+       1,
+       13,
+       0
+      ],
+      "loss": 326,
+      "pose": [
+       1,
+       13,
+       3
+      ],
+      "stall": 1,
+      "energy": 2,
+      "target": [
+       1,
+       16,
+       3
+      ]
+     },
+     {
+      "beat": 2,
+      "from": [
+       1,
+       13,
+       3
+      ],
+      "loss": 326,
+      "pose": [
+       1,
+       4,
+       3
+      ],
+      "stall": -1,
+      "energy": 2,
+      "target": [
+       1,
+       4,
+       3
+      ]
+     },
+     {
+      "beat": 3,
+      "from": [
+       1,
+       4,
+       3
+      ],
+      "loss": 304,
+      "pose": [
+       4,
+       7,
+       3
+      ],
+      "stall": -1,
+      "energy": 2,
+      "target": [
+       4,
+       7,
+       3
+      ]
+     },
+     {
+      "beat": 4,
+      "from": [
+       4,
+       7,
+       3
+      ],
+      "loss": 557,
+      "pose": [
+       1,
+       4,
+       3
+      ],
+      "stall": -1,
+      "energy": 2,
+      "target": [
+       1,
+       4,
+       3
+      ]
+     }
+    ],
+    "pending": [
+     1,
+     4,
+     0
+    ],
+    "scoreHash": "e7a21b229c21770b7559d52b2fb94c67630d134db27c5a598dc34da737e22431",
+    "modelVersion": "naive-bayes-0691264cac",
+    "followedPolicy": false
+   },
+   "version": 10,
+   "accepted": "queue"
+  },
+  "requestId": "14a12332-ba7a-45a7-b44e-9f860b51aa4a",
+  "createdAt": "2027-01-01T05:06:53.353Z"
+ },
+ {
+  "id": 41,
+  "showName": "encore",
+  "version": 11,
+  "commandKey": "encore-r5",
+  "actor": "operator",
+  "role": "operator",
+  "action": "record",
+  "input": {
+   "key": "encore-r5",
+   "stall": -1,
+   "action": "record",
+   "version": 10
+  },
+  "scoreHash": "e7a21b229c21770b7559d52b2fb94c67630d134db27c5a598dc34da737e22431",
+  "modelVersion": "naive-bayes-0691264cac",
+  "response": {
+   "show": "encore",
+   "state": {
+    "beat": 5,
+    "loss": 1667,
+    "pose": [
+     1,
+     4,
+     0
+    ],
+    "used": true,
+    "score": "tide",
+    "energy": 9,
+    "status": "Live",
+    "history": [
+     {
+      "beat": 1,
+      "from": [
+       1,
+       13,
+       0
+      ],
+      "loss": 326,
+      "pose": [
+       1,
+       13,
+       3
+      ],
+      "stall": 1,
+      "energy": 2,
+      "target": [
+       1,
+       16,
+       3
+      ]
+     },
+     {
+      "beat": 2,
+      "from": [
+       1,
+       13,
+       3
+      ],
+      "loss": 326,
+      "pose": [
+       1,
+       4,
+       3
+      ],
+      "stall": -1,
+      "energy": 2,
+      "target": [
+       1,
+       4,
+       3
+      ]
+     },
+     {
+      "beat": 3,
+      "from": [
+       1,
+       4,
+       3
+      ],
+      "loss": 304,
+      "pose": [
+       4,
+       7,
+       3
+      ],
+      "stall": -1,
+      "energy": 2,
+      "target": [
+       4,
+       7,
+       3
+      ]
+     },
+     {
+      "beat": 4,
+      "from": [
+       4,
+       7,
+       3
+      ],
+      "loss": 557,
+      "pose": [
+       1,
+       4,
+       3
+      ],
+      "stall": -1,
+      "energy": 2,
+      "target": [
+       1,
+       4,
+       3
+      ]
+     },
+     {
+      "beat": 5,
+      "from": [
+       1,
+       4,
+       3
+      ],
+      "loss": 154,
+      "pose": [
+       1,
+       4,
+       0
+      ],
+      "stall": -1,
+      "energy": 1,
+      "target": [
+       1,
+       4,
+       0
+      ]
+     }
+    ],
+    "pending": null,
+    "scoreHash": "e7a21b229c21770b7559d52b2fb94c67630d134db27c5a598dc34da737e22431",
+    "modelVersion": "naive-bayes-0691264cac",
+    "followedPolicy": false
+   },
+   "version": 11,
+   "accepted": "record"
+  },
+  "requestId": "cea7a4c6-8359-45fa-99b2-d1b18f840f3a",
+  "createdAt": "2027-01-01T05:06:53.358Z"
+ },
+ {
+  "id": 42,
+  "showName": "encore",
+  "version": 12,
+  "commandKey": "encore-q6",
+  "actor": "director",
+  "role": "director",
+  "action": "queue",
+  "input": {
+   "key": "encore-q6",
+   "action": "queue",
+   "target": [
+    1,
+    13,
+    0
+   ],
+   "version": 11
+  },
+  "scoreHash": "e7a21b229c21770b7559d52b2fb94c67630d134db27c5a598dc34da737e22431",
+  "modelVersion": "naive-bayes-0691264cac",
+  "response": {
+   "show": "encore",
+   "state": {
+    "beat": 5,
+    "loss": 1667,
+    "pose": [
+     1,
+     4,
+     0
+    ],
+    "used": true,
+    "score": "tide",
+    "energy": 9,
+    "status": "Pending",
+    "history": [
+     {
+      "beat": 1,
+      "from": [
+       1,
+       13,
+       0
+      ],
+      "loss": 326,
+      "pose": [
+       1,
+       13,
+       3
+      ],
+      "stall": 1,
+      "energy": 2,
+      "target": [
+       1,
+       16,
+       3
+      ]
+     },
+     {
+      "beat": 2,
+      "from": [
+       1,
+       13,
+       3
+      ],
+      "loss": 326,
+      "pose": [
+       1,
+       4,
+       3
+      ],
+      "stall": -1,
+      "energy": 2,
+      "target": [
+       1,
+       4,
+       3
+      ]
+     },
+     {
+      "beat": 3,
+      "from": [
+       1,
+       4,
+       3
+      ],
+      "loss": 304,
+      "pose": [
+       4,
+       7,
+       3
+      ],
+      "stall": -1,
+      "energy": 2,
+      "target": [
+       4,
+       7,
+       3
+      ]
+     },
+     {
+      "beat": 4,
+      "from": [
+       4,
+       7,
+       3
+      ],
+      "loss": 557,
+      "pose": [
+       1,
+       4,
+       3
+      ],
+      "stall": -1,
+      "energy": 2,
+      "target": [
+       1,
+       4,
+       3
+      ]
+     },
+     {
+      "beat": 5,
+      "from": [
+       1,
+       4,
+       3
+      ],
+      "loss": 154,
+      "pose": [
+       1,
+       4,
+       0
+      ],
+      "stall": -1,
+      "energy": 1,
+      "target": [
+       1,
+       4,
+       0
+      ]
+     }
+    ],
+    "pending": [
+     1,
+     13,
+     0
+    ],
+    "scoreHash": "e7a21b229c21770b7559d52b2fb94c67630d134db27c5a598dc34da737e22431",
+    "modelVersion": "naive-bayes-0691264cac",
+    "followedPolicy": false
+   },
+   "version": 12,
+   "accepted": "queue"
+  },
+  "requestId": "8556fdc3-176b-43df-b5a4-9c696b4fde69",
+  "createdAt": "2027-01-01T05:06:53.364Z"
+ },
+ {
+  "id": 43,
+  "showName": "encore",
+  "version": 13,
+  "commandKey": "encore-r6",
+  "actor": "operator",
+  "role": "operator",
+  "action": "record",
+  "input": {
+   "key": "encore-r6",
+   "stall": -1,
+   "action": "record",
+   "version": 12
+  },
+  "scoreHash": "e7a21b229c21770b7559d52b2fb94c67630d134db27c5a598dc34da737e22431",
+  "modelVersion": "naive-bayes-0691264cac",
+  "response": {
+   "show": "encore",
+   "state": {
+    "beat": 6,
+    "loss": 1974,
+    "pose": [
+     1,
+     13,
+     0
+    ],
+    "used": true,
+    "score": "tide",
+    "energy": 11,
+    "status": "Live",
+    "history": [
+     {
+      "beat": 1,
+      "from": [
+       1,
+       13,
+       0
+      ],
+      "loss": 326,
+      "pose": [
+       1,
+       13,
+       3
+      ],
+      "stall": 1,
+      "energy": 2,
+      "target": [
+       1,
+       16,
+       3
+      ]
+     },
+     {
+      "beat": 2,
+      "from": [
+       1,
+       13,
+       3
+      ],
+      "loss": 326,
+      "pose": [
+       1,
+       4,
+       3
+      ],
+      "stall": -1,
+      "energy": 2,
+      "target": [
+       1,
+       4,
+       3
+      ]
+     },
+     {
+      "beat": 3,
+      "from": [
+       1,
+       4,
+       3
+      ],
+      "loss": 304,
+      "pose": [
+       4,
+       7,
+       3
+      ],
+      "stall": -1,
+      "energy": 2,
+      "target": [
+       4,
+       7,
+       3
+      ]
+     },
+     {
+      "beat": 4,
+      "from": [
+       4,
+       7,
+       3
+      ],
+      "loss": 557,
+      "pose": [
+       1,
+       4,
+       3
+      ],
+      "stall": -1,
+      "energy": 2,
+      "target": [
+       1,
+       4,
+       3
+      ]
+     },
+     {
+      "beat": 5,
+      "from": [
+       1,
+       4,
+       3
+      ],
+      "loss": 154,
+      "pose": [
+       1,
+       4,
+       0
+      ],
+      "stall": -1,
+      "energy": 1,
+      "target": [
+       1,
+       4,
+       0
+      ]
+     },
+     {
+      "beat": 6,
+      "from": [
+       1,
+       4,
+       0
+      ],
+      "loss": 307,
+      "pose": [
+       1,
+       13,
+       0
+      ],
+      "stall": -1,
+      "energy": 2,
+      "target": [
+       1,
+       13,
+       0
+      ]
+     }
+    ],
+    "pending": null,
+    "scoreHash": "e7a21b229c21770b7559d52b2fb94c67630d134db27c5a598dc34da737e22431",
+    "modelVersion": "naive-bayes-0691264cac",
+    "followedPolicy": false
+   },
+   "version": 13,
+   "accepted": "record"
+  },
+  "requestId": "49095bf6-5a38-42b8-b495-848434999cde",
+  "createdAt": "2027-01-01T05:06:53.370Z"
+ },
+ {
+  "id": 44,
+  "showName": "encore",
+  "version": 14,
+  "commandKey": "encore-submit",
+  "actor": "director",
+  "role": "director",
+  "action": "submit",
+  "input": {
+   "key": "encore-submit",
+   "action": "submit",
+   "version": 13
+  },
+  "scoreHash": "e7a21b229c21770b7559d52b2fb94c67630d134db27c5a598dc34da737e22431",
+  "modelVersion": "naive-bayes-0691264cac",
+  "response": {
+   "show": "encore",
+   "state": {
+    "beat": 6,
+    "loss": 1974,
+    "pose": [
+     1,
+     13,
+     0
+    ],
+    "used": true,
+    "score": "tide",
+    "energy": 11,
+    "status": "Review",
+    "history": [
+     {
+      "beat": 1,
+      "from": [
+       1,
+       13,
+       0
+      ],
+      "loss": 326,
+      "pose": [
+       1,
+       13,
+       3
+      ],
+      "stall": 1,
+      "energy": 2,
+      "target": [
+       1,
+       16,
+       3
+      ]
+     },
+     {
+      "beat": 2,
+      "from": [
+       1,
+       13,
+       3
+      ],
+      "loss": 326,
+      "pose": [
+       1,
+       4,
+       3
+      ],
+      "stall": -1,
+      "energy": 2,
+      "target": [
+       1,
+       4,
+       3
+      ]
+     },
+     {
+      "beat": 3,
+      "from": [
+       1,
+       4,
+       3
+      ],
+      "loss": 304,
+      "pose": [
+       4,
+       7,
+       3
+      ],
+      "stall": -1,
+      "energy": 2,
+      "target": [
+       4,
+       7,
+       3
+      ]
+     },
+     {
+      "beat": 4,
+      "from": [
+       4,
+       7,
+       3
+      ],
+      "loss": 557,
+      "pose": [
+       1,
+       4,
+       3
+      ],
+      "stall": -1,
+      "energy": 2,
+      "target": [
+       1,
+       4,
+       3
+      ]
+     },
+     {
+      "beat": 5,
+      "from": [
+       1,
+       4,
+       3
+      ],
+      "loss": 154,
+      "pose": [
+       1,
+       4,
+       0
+      ],
+      "stall": -1,
+      "energy": 1,
+      "target": [
+       1,
+       4,
+       0
+      ]
+     },
+     {
+      "beat": 6,
+      "from": [
+       1,
+       4,
+       0
+      ],
+      "loss": 307,
+      "pose": [
+       1,
+       13,
+       0
+      ],
+      "stall": -1,
+      "energy": 2,
+      "target": [
+       1,
+       13,
+       0
+      ]
+     }
+    ],
+    "pending": null,
+    "scoreHash": "e7a21b229c21770b7559d52b2fb94c67630d134db27c5a598dc34da737e22431",
+    "modelVersion": "naive-bayes-0691264cac",
+    "followedPolicy": false
+   },
+   "version": 14,
+   "accepted": "submit"
+  },
+  "requestId": "09cebbfe-0c37-46b5-8d78-0f4dbe5e0c18",
+  "createdAt": "2027-01-01T05:06:53.375Z"
+ },
+ {
+  "id": 45,
+  "showName": "encore",
+  "version": 15,
+  "commandKey": "encore-publish",
+  "actor": "critic",
+  "role": "critic",
+  "action": "publish",
+  "input": {
+   "key": "encore-publish",
+   "action": "publish",
+   "version": 14
+  },
+  "scoreHash": "e7a21b229c21770b7559d52b2fb94c67630d134db27c5a598dc34da737e22431",
+  "modelVersion": "naive-bayes-0691264cac",
+  "response": {
+   "show": "encore",
+   "state": {
+    "beat": 6,
+    "loss": 1974,
+    "pose": [
+     1,
+     13,
+     0
+    ],
+    "used": true,
+    "score": "tide",
+    "energy": 11,
+    "status": "Published",
+    "history": [
+     {
+      "beat": 1,
+      "from": [
+       1,
+       13,
+       0
+      ],
+      "loss": 326,
+      "pose": [
+       1,
+       13,
+       3
+      ],
+      "stall": 1,
+      "energy": 2,
+      "target": [
+       1,
+       16,
+       3
+      ]
+     },
+     {
+      "beat": 2,
+      "from": [
+       1,
+       13,
+       3
+      ],
+      "loss": 326,
+      "pose": [
+       1,
+       4,
+       3
+      ],
+      "stall": -1,
+      "energy": 2,
+      "target": [
+       1,
+       4,
+       3
+      ]
+     },
+     {
+      "beat": 3,
+      "from": [
+       1,
+       4,
+       3
+      ],
+      "loss": 304,
+      "pose": [
+       4,
+       7,
+       3
+      ],
+      "stall": -1,
+      "energy": 2,
+      "target": [
+       4,
+       7,
+       3
+      ]
+     },
+     {
+      "beat": 4,
+      "from": [
+       4,
+       7,
+       3
+      ],
+      "loss": 557,
+      "pose": [
+       1,
+       4,
+       3
+      ],
+      "stall": -1,
+      "energy": 2,
+      "target": [
+       1,
+       4,
+       3
+      ]
+     },
+     {
+      "beat": 5,
+      "from": [
+       1,
+       4,
+       3
+      ],
+      "loss": 154,
+      "pose": [
+       1,
+       4,
+       0
+      ],
+      "stall": -1,
+      "energy": 1,
+      "target": [
+       1,
+       4,
+       0
+      ]
+     },
+     {
+      "beat": 6,
+      "from": [
+       1,
+       4,
+       0
+      ],
+      "loss": 307,
+      "pose": [
+       1,
+       13,
+       0
+      ],
+      "stall": -1,
+      "energy": 2,
+      "target": [
+       1,
+       13,
+       0
+      ]
+     }
+    ],
+    "pending": null,
+    "scoreHash": "e7a21b229c21770b7559d52b2fb94c67630d134db27c5a598dc34da737e22431",
+    "modelVersion": "naive-bayes-0691264cac",
+    "followedPolicy": false
+   },
+   "version": 15,
+   "accepted": "publish"
+  },
+  "requestId": "2aca236a-2e22-44f7-a4a5-fd8041d9c95c",
+  "createdAt": "2027-01-01T05:06:53.594Z"
+ }
+]

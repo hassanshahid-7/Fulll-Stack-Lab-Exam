@@ -1,0 +1,885 @@
+{
+  "generated": "2027-01-01T05:06:09.605Z",
+  "model": "naive-bayes-0691264cac",
+  "standInData": true,
+  "twins": {
+    "feasible": true,
+    "guaranteed": [
+      5,
+      2150
+    ],
+    "uninterruptedTotal": [
+      4,
+      2144
+    ],
+    "uninterruptedFeasible": true,
+    "placements": [
+      {
+        "beat": 2,
+        "sets": 1,
+        "assignments": 2
+      },
+      {
+        "beat": 4,
+        "sets": 1,
+        "assignments": 2
+      }
+    ],
+    "statesExplored": 74,
+    "elapsedMs": 12,
+    "verifier": {
+      "ok": true,
+      "checkedNodes": 14,
+      "optimalityChecked": true
+    },
+    "comparison": {
+      "trace": [
+        {
+          "t": 1,
+          "target": [
+            8,
+            9
+          ],
+          "violations": []
+        },
+        {
+          "t": 2,
+          "target": [
+            8,
+            9
+          ],
+          "violations": []
+        },
+        {
+          "t": 3,
+          "target": [
+            8,
+            9
+          ],
+          "violations": []
+        },
+        {
+          "t": 4,
+          "target": [
+            8,
+            9
+          ],
+          "violations": []
+        },
+        {
+          "t": 5,
+          "target": [
+            5,
+            12
+          ],
+          "violations": []
+        },
+        {
+          "t": 6,
+          "target": [
+            5,
+            12
+          ],
+          "violations": []
+        }
+      ],
+      "succeeds": true
+    },
+    "premiere": {
+      "log": [
+        {
+          "key": "premiere-q1",
+          "accepted": true,
+          "preferred": true
+        },
+        {
+          "key": "premiere-r1",
+          "accepted": true,
+          "violation": null
+        },
+        {
+          "key": "premiere-q2",
+          "accepted": true,
+          "preferred": true
+        },
+        {
+          "key": "premiere-r2",
+          "accepted": true,
+          "violation": null
+        },
+        {
+          "key": "premiere-q3",
+          "accepted": true,
+          "preferred": true
+        },
+        {
+          "key": "premiere-r3",
+          "accepted": true,
+          "violation": null
+        },
+        {
+          "key": "premiere-q4",
+          "accepted": true,
+          "preferred": true
+        },
+        {
+          "key": "premiere-r4",
+          "accepted": true,
+          "violation": null
+        },
+        {
+          "key": "premiere-q5",
+          "accepted": true,
+          "preferred": false
+        },
+        {
+          "key": "premiere-r5",
+          "accepted": true,
+          "violation": null
+        },
+        {
+          "key": "premiere-q6",
+          "accepted": true,
+          "preferred": true
+        },
+        {
+          "key": "premiere-r6",
+          "accepted": true,
+          "violation": null
+        }
+      ],
+      "targets": [
+        [
+          8,
+          9
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          5,
+          9
+        ],
+        [
+          5,
+          12
+        ]
+      ],
+      "recorded": [
+        [
+          5,
+          12
+        ],
+        [
+          5,
+          9
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          5,
+          9
+        ],
+        [
+          5,
+          12
+        ]
+      ],
+      "sameTargetsUninterrupted": [
+        [
+          5,
+          12
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          5,
+          9
+        ],
+        [
+          5,
+          12
+        ]
+      ],
+      "uninterruptedViolations": [],
+      "firstDivergenceBeat": 1,
+      "firstReturnBeat": 2,
+      "continuation": {
+        "afterStall": [
+          2,
+          1358
+        ],
+        "uninterrupted": [
+          3,
+          1364
+        ],
+        "note": "same pose, but a spent stall allowance changes the obligations that remain"
+      },
+      "policyDiffersFromFixedSequenceAt": 5,
+      "frames": {
+        "opening": {
+          "beat": 0,
+          "version": 1,
+          "pose": [
+            5,
+            12
+          ],
+          "screens": [
+            [
+              2,
+              3
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              3,
+              5
+            ]
+          ]
+        },
+        "firstPending": {
+          "version": 2,
+          "pose": [
+            5,
+            12
+          ],
+          "target": [
+            8,
+            9
+          ]
+        },
+        "firstCue": {
+          "beat": 2,
+          "version": 5,
+          "pose": [
+            8,
+            9
+          ],
+          "screens": [
+            [
+              2,
+              3
+            ],
+            [
+              2,
+              3
+            ],
+            [
+              0,
+              8
+            ]
+          ]
+        },
+        "curtain": {
+          "beat": 6,
+          "version": 13,
+          "pose": [
+            5,
+            12
+          ],
+          "screens": [
+            [
+              2,
+              3
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              3,
+              5
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "ferryman": {
+    "feasible": true,
+    "guaranteed": [
+      12,
+      1487
+    ],
+    "uninterruptedTotal": [
+      10,
+      1499
+    ],
+    "uninterruptedFeasible": true,
+    "placements": [
+      {
+        "beat": 3,
+        "sets": 1,
+        "assignments": 6
+      }
+    ],
+    "statesExplored": 2909,
+    "elapsedMs": 135,
+    "verifier": {
+      "ok": true,
+      "checkedNodes": 16,
+      "optimalityChecked": true
+    },
+    "comparison": {
+      "trace": [
+        {
+          "t": 1,
+          "target": [
+            1,
+            4,
+            3
+          ],
+          "violations": []
+        },
+        {
+          "t": 2,
+          "target": [
+            4,
+            7,
+            3
+          ],
+          "violations": []
+        },
+        {
+          "t": 3,
+          "target": [
+            4,
+            7,
+            3
+          ],
+          "violations": []
+        },
+        {
+          "t": 4,
+          "target": [
+            1,
+            4,
+            3
+          ],
+          "violations": []
+        },
+        {
+          "t": 5,
+          "target": [
+            1,
+            13,
+            0
+          ],
+          "violations": []
+        },
+        {
+          "t": 6,
+          "target": [
+            1,
+            13,
+            0
+          ],
+          "violations": []
+        }
+      ],
+      "succeeds": true
+    },
+    "encore": {
+      "log": [
+        {
+          "key": "encore-q1",
+          "accepted": true,
+          "preferred": false
+        },
+        {
+          "key": "encore-r1",
+          "accepted": true,
+          "violation": null
+        },
+        {
+          "key": "encore-q2",
+          "accepted": true,
+          "preferred": false
+        },
+        {
+          "key": "encore-r2",
+          "accepted": true,
+          "violation": null
+        },
+        {
+          "key": "encore-q3",
+          "accepted": true,
+          "preferred": true
+        },
+        {
+          "key": "encore-r3",
+          "accepted": true,
+          "violation": null
+        },
+        {
+          "key": "encore-q4",
+          "accepted": true,
+          "preferred": false
+        },
+        {
+          "key": "encore-r4",
+          "accepted": true,
+          "violation": null
+        },
+        {
+          "key": "encore-q5",
+          "accepted": true,
+          "preferred": false
+        },
+        {
+          "key": "encore-r5",
+          "accepted": true,
+          "violation": null
+        },
+        {
+          "key": "encore-q6",
+          "accepted": true,
+          "preferred": true
+        },
+        {
+          "key": "encore-r6",
+          "accepted": true,
+          "violation": null
+        }
+      ],
+      "targets": [
+        [
+          1,
+          16,
+          3
+        ],
+        [
+          1,
+          4,
+          3
+        ],
+        [
+          4,
+          7,
+          3
+        ],
+        [
+          1,
+          4,
+          3
+        ],
+        [
+          1,
+          4,
+          0
+        ],
+        [
+          1,
+          13,
+          0
+        ]
+      ],
+      "recorded": [
+        [
+          1,
+          13,
+          0
+        ],
+        [
+          1,
+          13,
+          3
+        ],
+        [
+          1,
+          4,
+          3
+        ],
+        [
+          4,
+          7,
+          3
+        ],
+        [
+          1,
+          4,
+          3
+        ],
+        [
+          1,
+          4,
+          0
+        ],
+        [
+          1,
+          13,
+          0
+        ]
+      ],
+      "sameTargetsUninterrupted": [
+        [
+          1,
+          13,
+          0
+        ],
+        [
+          1,
+          16,
+          3
+        ]
+      ],
+      "uninterruptedViolations": [
+        "beat 2: cube B must change one coordinate by one unit"
+      ],
+      "firstDivergenceBeat": 1,
+      "firstReturnBeat": null,
+      "continuation": null,
+      "policyDiffersFromFixedSequenceAt": 1,
+      "frames": {
+        "opening": {
+          "beat": 0,
+          "version": 1,
+          "pose": [
+            1,
+            13,
+            0
+          ],
+          "screens": [
+            [
+              0,
+              1,
+              4
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              0,
+              1,
+              4
+            ]
+          ]
+        },
+        "firstPending": {
+          "version": 2,
+          "pose": [
+            1,
+            13,
+            0
+          ],
+          "target": [
+            1,
+            16,
+            3
+          ]
+        },
+        "firstCue": {
+          "beat": 3,
+          "version": 7,
+          "pose": [
+            4,
+            7,
+            3
+          ],
+          "screens": [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              3,
+              4,
+              7
+            ]
+          ]
+        },
+        "curtain": {
+          "beat": 6,
+          "version": 13,
+          "pose": [
+            1,
+            13,
+            0
+          ],
+          "screens": [
+            [
+              0,
+              1,
+              4
+            ],
+            [
+              0,
+              4
+            ],
+            [
+              0,
+              1,
+              4
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "matinee": {
+    "feasible": false,
+    "guaranteed": null,
+    "uninterruptedTotal": null,
+    "uninterruptedFeasible": true,
+    "placements": [
+      {
+        "beat": 1,
+        "sets": 1,
+        "assignments": 2
+      },
+      {
+        "beat": 4,
+        "sets": 1,
+        "assignments": 2
+      }
+    ],
+    "statesExplored": 114,
+    "elapsedMs": 6,
+    "verifier": {
+      "ok": true,
+      "checkedNodes": 1,
+      "optimalityChecked": true
+    },
+    "concession": {
+      "possible": true,
+      "size": 8,
+      "edits": [
+        [
+          1,
+          1,
+          1
+        ],
+        [
+          1,
+          1,
+          2
+        ],
+        [
+          1,
+          1,
+          3
+        ],
+        [
+          1,
+          1,
+          4
+        ],
+        [
+          1,
+          2,
+          0
+        ],
+        [
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          5
+        ],
+        [
+          1,
+          2,
+          8
+        ]
+      ],
+      "tested": 33,
+      "elapsedMs": 99
+    }
+  },
+  "ferrymanChallenge": {
+    "change": {
+      "beat": 3,
+      "screen": "Roof",
+      "pixel": 0
+    },
+    "feasible": false,
+    "guaranteed": null,
+    "uninterruptedTotal": null,
+    "uninterruptedFeasible": false,
+    "placements": [
+      {
+        "beat": 3,
+        "sets": 0,
+        "assignments": 0
+      }
+    ],
+    "statesExplored": 522,
+    "elapsedMs": 118,
+    "verifier": {
+      "ok": true,
+      "checkedNodes": 483,
+      "optimalityChecked": true
+    },
+    "concession": {
+      "possible": true,
+      "size": 1,
+      "edits": [
+        [
+          3,
+          2,
+          0
+        ]
+      ],
+      "tested": 1,
+      "elapsedMs": 72
+    }
+  },
+  "informativeDistanceCase": {
+    "file": "data/challenge-distance.json",
+    "attempts": 25,
+    "distanceTargets": [
+      [
+        16,
+        9
+      ],
+      [
+        15,
+        10
+      ],
+      [
+        15,
+        10
+      ],
+      [
+        15,
+        10
+      ],
+      [
+        16,
+        9
+      ],
+      [
+        17,
+        0
+      ],
+      [
+        17,
+        0
+      ],
+      [
+        17,
+        0
+      ]
+    ],
+    "distanceViolations": [
+      "seal visible on the salt wall at beat 2",
+      "seal visible on the salt wall at beat 5"
+    ],
+    "policyGuarantee": [
+      12,
+      2367
+    ],
+    "policyTargets": [
+      [
+        16,
+        9
+      ],
+      [
+        16,
+        10
+      ],
+      [
+        15,
+        10
+      ],
+      [
+        15,
+        10
+      ],
+      [
+        16,
+        10
+      ],
+      [
+        17,
+        9
+      ],
+      [
+        17,
+        0
+      ],
+      [
+        17,
+        0
+      ]
+    ],
+    "firstDifferenceBeat": 2
+  },
+  "tamper": {
+    "change": "root claimed loss reduced by 1",
+    "verdict": {
+      "ok": false,
+      "rejected": "0:5,12:0: claimed value (5,2149) is not the worst outcome (5,2150)",
+      "checkedNodes": 14,
+      "optimalityChecked": false
+    }
+  },
+  "lightingComparison": [
+    {
+      "model": "naive-bayes-0691264cac",
+      "guaranteed": [
+        5,
+        2150
+      ],
+      "firstTarget": [
+        8,
+        9
+      ]
+    },
+    {
+      "model": "constant-0691264cac",
+      "guaranteed": [
+        5,
+        2454
+      ],
+      "firstTarget": [
+        8,
+        9
+      ]
+    }
+  ],
+  "lightingNote": "Feasibility, admissibility and energy depend only on geometry. Loss totals and loss tie-breaks among equal-energy instructions depend on the model."
+}

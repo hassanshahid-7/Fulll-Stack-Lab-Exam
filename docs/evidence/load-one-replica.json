@@ -1,0 +1,8060 @@
+{
+ "summary": {
+  "label": "one-replica",
+  "when": "2027-01-01T05:05:39.714Z",
+  "hardware": {
+   "cpu": "Intel(R) Xeon(R) Processor @ 2.30GHz",
+   "cores": 2,
+   "memoryGb": 8,
+   "platform": "linux"
+  },
+  "seed": 42,
+  "paceSeconds": 20,
+  "clients": 20,
+  "mix": {
+   "reads": 888,
+   "decisions": 112
+  },
+  "throughputPerSecond": 50,
+  "read": {
+   "p50": 3,
+   "p95": 5
+  },
+  "decision": {
+   "p50": 6.3,
+   "p95": 9.3
+  },
+  "errors": 0,
+  "timeouts": 0,
+  "conflicts": 0,
+  "byInstance": {
+   "api1": 684,
+   "api2": 316
+  },
+  "perInstanceWindowMs": {
+   "api1": {
+    "first": 0,
+    "last": 19960,
+    "longestGap": [
+     519,
+     561
+    ]
+   },
+   "api2": {
+    "first": 20,
+    "last": 19980,
+    "longestGap": [
+     8500,
+     15899
+    ]
+   }
+  },
+  "reconciliation": {
+   "acknowledged": 112,
+   "unacknowledged": [],
+   "journalled": 112
+  }
+ },
+ "results": [
+  {
+   "at": 0,
+   "kind": "decision",
+   "status": 200,
+   "ms": 4.731576000000018,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 20,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.8745439999999576,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 40,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.2276519999999778,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 60,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.3760800000000017,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 79,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.1598559999999907,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 100,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.5131230000000073,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 119,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.8896080000000097,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 139,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.2723960000000147,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 160,
+   "kind": "read",
+   "status": 200,
+   "ms": 4.076522000000011,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 179,
+   "kind": "decision",
+   "status": 200,
+   "ms": 6.973389999999995,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 199,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.0382620000000315,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 220,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.1122950000000174,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 240,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.098854000000074,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 260,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.8261439999999993,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 279,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.171487999999954,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 300,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.1375969999999143,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 320,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.0816469999999754,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 339,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.506370000000061,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 360,
+   "kind": "decision",
+   "status": 200,
+   "ms": 7.040933999999993,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 379,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.0582450000000563,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 399,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.969101999999907,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 420,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.247659999999996,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 440,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.4107999999999947,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 460,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.2442780000000084,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 480,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.050444000000084,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 500,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.251447999999982,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 519,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.8841039999999794,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 539,
+   "kind": "decision",
+   "status": 200,
+   "ms": 6.3299990000000435,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 561,
+   "kind": "read",
+   "status": 200,
+   "ms": 13.047816000000012,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 579,
+   "kind": "read",
+   "status": 200,
+   "ms": 4.477712999999994,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 600,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.1034689999999046,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 620,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.0369459999999435,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 639,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.9701009999999997,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 660,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.0665840000000344,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 680,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.1958410000000868,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 700,
+   "kind": "read",
+   "status": 200,
+   "ms": 5.246327999999949,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 720,
+   "kind": "decision",
+   "status": 200,
+   "ms": 6.207881999999927,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 740,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.2345769999999447,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 759,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.717536999999993,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 779,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.428220999999894,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 800,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.2113600000000133,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 819,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.440759000000071,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 840,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.5933299999999235,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 860,
+   "kind": "read",
+   "status": 200,
+   "ms": 5.022416000000021,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 880,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.552498000000014,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 900,
+   "kind": "decision",
+   "status": 200,
+   "ms": 8.49180699999988,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 919,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.1466179999999895,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 940,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.637455999999929,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 960,
+   "kind": "read",
+   "status": 200,
+   "ms": 5.824057999999923,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 980,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.6002670000000307,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 999,
+   "kind": "read",
+   "status": 200,
+   "ms": 5.069676000000072,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 1020,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.7272680000000946,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 1040,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.8509939999999006,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 1060,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.9082499999999527,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 1080,
+   "kind": "decision",
+   "status": 200,
+   "ms": 6.6017360000000735,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 1100,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.379962000000205,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 1119,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.34604800000011,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 1140,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.4095230000000356,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 1159,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.407371000000012,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 1180,
+   "kind": "read",
+   "status": 200,
+   "ms": 4.977384000000029,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 1200,
+   "kind": "read",
+   "status": 200,
+   "ms": 4.584019000000126,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 1220,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.479799999999841,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 1239,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.5592229999999745,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 1259,
+   "kind": "decision",
+   "status": 200,
+   "ms": 7.142542000000049,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 1280,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.3952099999999064,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 1299,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.4794480000000476,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 1320,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.2948049999999967,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 1339,
+   "kind": "read",
+   "status": 200,
+   "ms": 4.022764000000052,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 1360,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.265325999999959,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 1379,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.604278999999906,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 1400,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.173768999999993,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 1419,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.5229009999998198,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 1440,
+   "kind": "decision",
+   "status": 200,
+   "ms": 5.909890000000132,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 1459,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.315372000000025,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 1480,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.2818589999999404,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 1499,
+   "kind": "read",
+   "status": 200,
+   "ms": 5.269467000000077,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 1520,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.276213000000098,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 1540,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.2142730000000483,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 1559,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.2014439999998103,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 1580,
+   "kind": "read",
+   "status": 200,
+   "ms": 4.299993000000086,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 1599,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.5332660000001397,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 1619,
+   "kind": "decision",
+   "status": 200,
+   "ms": 6.048904999999877,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 1639,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.938282999999956,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 1659,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.440313999999944,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 1680,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.3701780000001236,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 1700,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.269023000000061,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 1720,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.798432000000048,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 1740,
+   "kind": "read",
+   "status": 200,
+   "ms": 4.056368999999904,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 1760,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.9451420000000326,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 1779,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.345307000000048,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 1800,
+   "kind": "decision",
+   "status": 200,
+   "ms": 5.929795999999897,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 1820,
+   "kind": "read",
+   "status": 200,
+   "ms": 5.382051000000047,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 1839,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.997704999999769,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 1860,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.1744269999999233,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 1880,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.936123999999836,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 1900,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.2039009999998598,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 1919,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.7718119999999544,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 1939,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.0016630000000077,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 1959,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.6823279999998704,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 1979,
+   "kind": "decision",
+   "status": 200,
+   "ms": 5.874026999999842,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 1999,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.765299000000141,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 2019,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.031463000000258,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 2039,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.7658830000000307,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 2059,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.2642760000003364,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 2080,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.237133999999969,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 2099,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.4758459999998195,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 2120,
+   "kind": "read",
+   "status": 200,
+   "ms": 4.149528999999802,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 2139,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.316867999999886,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 2160,
+   "kind": "decision",
+   "status": 200,
+   "ms": 7.40953300000001,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 2180,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.081285000000207,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 2200,
+   "kind": "read",
+   "status": 200,
+   "ms": 4.996498999999858,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 2220,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.3395730000002004,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 2240,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.8735450000003766,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 2260,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.920759999999973,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 2280,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.8961410000001706,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 2300,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.973149999999805,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 2320,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.969600000000355,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 2340,
+   "kind": "decision",
+   "status": 200,
+   "ms": 6.411059000000023,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 2360,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.8305639999998675,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 2380,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.1384719999996378,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 2400,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.8695299999999406,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 2420,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.050329000000147,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 2439,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.0642290000000685,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 2460,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.2931369999996605,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 2480,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.1103229999998803,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 2499,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.647841999999855,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 2519,
+   "kind": "decision",
+   "status": 200,
+   "ms": 7.152838999999858,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 2540,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.1105940000002192,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 2559,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.9011169999998856,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 2579,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.142051999999694,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 2600,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.356250000000273,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 2620,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.2601709999999002,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 2640,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.9358350000002247,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 2660,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.0627049999998235,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 2680,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.828421000000162,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 2700,
+   "kind": "decision",
+   "status": 200,
+   "ms": 7.42837499999996,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 2720,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.7278120000000854,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 2739,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.0264030000003004,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 2760,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.459034999999858,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 2779,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.3442180000001827,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 2800,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.1467830000001413,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 2819,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.444727000000057,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 2840,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.0019210000000385,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 2860,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.401734000000033,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 2880,
+   "kind": "decision",
+   "status": 200,
+   "ms": 6.258908999999676,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 2900,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.299093999999968,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 2920,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.029590999999982,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 2940,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.9343109999999797,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 2960,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.1686789999998837,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 2979,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.3560820000002423,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 3000,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.4280549999998584,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 3019,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.064350999999988,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 3040,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.1481950000002143,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 3060,
+   "kind": "decision",
+   "status": 200,
+   "ms": 7.285150000000158,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 3080,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.0731189999996786,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 3100,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.15505499999972,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 3119,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.8053679999998167,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 3139,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.9218220000002475,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 3159,
+   "kind": "read",
+   "status": 200,
+   "ms": 4.282065999999759,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 3180,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.79028100000005,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 3200,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.0222829999997884,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 3219,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.103501000000051,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 3239,
+   "kind": "decision",
+   "status": 200,
+   "ms": 5.807366999999886,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 3259,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.9000209999999242,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 3279,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.1384989999996833,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 3300,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.280091000000084,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 3319,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.7828779999999824,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 3339,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.098867000000155,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 3360,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.32727100000011,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 3379,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.763749000000189,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 3399,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.197172000000137,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 3420,
+   "kind": "decision",
+   "status": 200,
+   "ms": 7.441960000000108,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 3439,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.381644999999935,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 3460,
+   "kind": "read",
+   "status": 200,
+   "ms": 5.864579999999933,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 3480,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.96459700000014,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 3499,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.043457000000217,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 3520,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.982955999999831,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 3540,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.3204749999999876,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 3560,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.9788790000002336,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 3579,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.761257999999998,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 3599,
+   "kind": "decision",
+   "status": 200,
+   "ms": 6.726678999999876,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 3619,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.371947999999975,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 3640,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.5091730000003736,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 3660,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.55571800000007,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 3679,
+   "kind": "read",
+   "status": 200,
+   "ms": 5.937275000000227,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 3699,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.1614380000000892,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 3720,
+   "kind": "read",
+   "status": 200,
+   "ms": 5.314417999999932,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 3739,
+   "kind": "read",
+   "status": 200,
+   "ms": 4.0400620000000345,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 3760,
+   "kind": "read",
+   "status": 200,
+   "ms": 6.522098999999798,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 3779,
+   "kind": "decision",
+   "status": 200,
+   "ms": 7.485842999999932,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 3800,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.009939999999915,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 3819,
+   "kind": "read",
+   "status": 200,
+   "ms": 16.686031000000185,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 3840,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.927301000000625,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 3859,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.527919000000111,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 3880,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.449330999999802,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 3900,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.074265999999625,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 3920,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.63695000000007,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 3940,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.522501999999804,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 3960,
+   "kind": "decision",
+   "status": 200,
+   "ms": 9.040651000000253,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 3980,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.3001520000007076,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 4000,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.322815999999875,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 4020,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.131061000000045,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 4039,
+   "kind": "read",
+   "status": 200,
+   "ms": 5.937668999999914,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 4060,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.224804999999833,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 4079,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.0836419999995996,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 4100,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.0759390000002895,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 4120,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.0763689999994313,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 4139,
+   "kind": "decision",
+   "status": 200,
+   "ms": 7.967666000000463,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 4159,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.7501830000001064,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 4179,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.1223430000000008,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 4200,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.0041479999999865,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 4220,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.202693000000181,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 4239,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.2786589999996067,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 4260,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.9837029999998776,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 4280,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.920546999999715,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 4300,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.0647969999999987,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 4319,
+   "kind": "decision",
+   "status": 200,
+   "ms": 5.742443000000094,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 4339,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.528479999999945,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 4360,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.5474649999996473,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 4380,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.884755000000041,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 4400,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.8731180000004315,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 4420,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.8580409999995027,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 4440,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.446293999999398,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 4460,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.729732000000695,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 4479,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.8418480000000272,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 4500,
+   "kind": "decision",
+   "status": 200,
+   "ms": 7.2986119999995935,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 4520,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.6901440000001458,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 4540,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.210635999999795,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 4559,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.1539709999997285,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 4580,
+   "kind": "read",
+   "status": 200,
+   "ms": 6.65380499999992,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 4600,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.936572999999953,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 4620,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.097614000000249,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 4640,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.2625660000003336,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 4660,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.18516499999987,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 4680,
+   "kind": "decision",
+   "status": 200,
+   "ms": 5.333794000000125,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 4700,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.890722999999525,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 4720,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.699684000000161,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 4739,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.827052999999978,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 4760,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.534545000000435,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 4780,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.7519920000004277,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 4800,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.9332610000001296,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 4820,
+   "kind": "read",
+   "status": 200,
+   "ms": 4.294897000000674,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 4840,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.76322700000037,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 4860,
+   "kind": "decision",
+   "status": 200,
+   "ms": 6.3888480000005075,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 4880,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.2330080000001544,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 4900,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.0997049999996307,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 4919,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.0189149999996516,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 4940,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.658035999999811,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 4960,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.769231000000218,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 4979,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.8754870000002484,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 4999,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.654171999999562,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 5020,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.8185960000000705,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 5040,
+   "kind": "decision",
+   "status": 200,
+   "ms": 6.117570000000342,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 5059,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.775246000000152,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 5079,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.6314480000000913,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 5099,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.6385780000000523,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 5120,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.9437809999999445,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 5140,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.188413999999284,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 5159,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.726049000000785,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 5179,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.9150110000000495,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 5199,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.663100000000668,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 5219,
+   "kind": "decision",
+   "status": 200,
+   "ms": 5.839182000000619,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 5239,
+   "kind": "read",
+   "status": 200,
+   "ms": 4.247203000000809,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 5260,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.734935999999834,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 5280,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.058948999999302,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 5300,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.7881479999996372,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 5319,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.9532749999998487,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 5339,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.912984000000506,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 5359,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.3462749999998778,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 5380,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.041215999999622,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 5400,
+   "kind": "decision",
+   "status": 200,
+   "ms": 7.523412999999891,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 5420,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.043593000000328,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 5440,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.982731000000058,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 5459,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.0216190000001006,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 5480,
+   "kind": "read",
+   "status": 200,
+   "ms": 5.8288220000004,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 5499,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.857532999999421,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 5520,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.2111720000002606,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 5540,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.1669119999996838,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 5559,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.14181600000029,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 5580,
+   "kind": "decision",
+   "status": 200,
+   "ms": 5.95954299999994,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 5600,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.8860410000006596,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 5620,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.6840620000002673,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 5640,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.3995489999997517,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 5659,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.9713519999995697,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 5679,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.117099000000053,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 5700,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.041874000000462,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 5720,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.320277000000715,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 5740,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.1286479999998846,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 5760,
+   "kind": "decision",
+   "status": 200,
+   "ms": 6.339778999999908,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 5779,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.3707129999993413,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 5800,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.0894230000003517,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 5819,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.403317000000243,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 5840,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.0241100000002916,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 5859,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.5109390000006897,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 5880,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.241815000000315,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 5899,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.3668100000004415,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 5920,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.771654000000126,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 5940,
+   "kind": "decision",
+   "status": 200,
+   "ms": 5.9928450000006706,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 5960,
+   "kind": "read",
+   "status": 200,
+   "ms": 5.194443000000319,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 5980,
+   "kind": "read",
+   "status": 200,
+   "ms": 5.331481000000167,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 6000,
+   "kind": "read",
+   "status": 200,
+   "ms": 4.5117419999996855,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 6020,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.4113500000003114,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 6039,
+   "kind": "read",
+   "status": 200,
+   "ms": 6.532371000000239,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 6060,
+   "kind": "read",
+   "status": 200,
+   "ms": 4.964565000000221,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 6079,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.2249030000002676,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 6100,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.4020549999995637,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 6119,
+   "kind": "decision",
+   "status": 200,
+   "ms": 5.207439999999224,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 6140,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.8226199999999153,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 6160,
+   "kind": "read",
+   "status": 200,
+   "ms": 4.169912999999724,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 6180,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.2827509999997346,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 6199,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.209592999999586,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 6220,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.1426919999994425,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 6240,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.9650590000001102,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 6259,
+   "kind": "read",
+   "status": 200,
+   "ms": 5.572245000000294,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 6280,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.078519000000597,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 6299,
+   "kind": "decision",
+   "status": 200,
+   "ms": 6.997054999999818,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 6319,
+   "kind": "read",
+   "status": 200,
+   "ms": 5.409248999999363,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 6340,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.508654000000206,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 6360,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.9486649999998917,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 6380,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.0631430000003093,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 6400,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.8063569999994797,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 6420,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.2190370000007533,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 6439,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.2522650000000795,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 6460,
+   "kind": "read",
+   "status": 200,
+   "ms": 4.961497000000236,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 6480,
+   "kind": "decision",
+   "status": 200,
+   "ms": 5.864553999999771,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 6500,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.967555000000175,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 6519,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.6971999999996115,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 6540,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.9554250000001048,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 6559,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.501032000000123,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 6580,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.2191030000003593,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 6599,
+   "kind": "read",
+   "status": 200,
+   "ms": 6.574594000000616,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 6620,
+   "kind": "read",
+   "status": 200,
+   "ms": 4.514782999999625,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 6640,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.8244469999999637,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 6660,
+   "kind": "decision",
+   "status": 200,
+   "ms": 6.741558000000623,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 6680,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.9453719999992245,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 6700,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.853248999999778,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 6720,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.818944999999985,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 6740,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.8731010000001334,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 6760,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.7791120000001683,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 6780,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.177306999999928,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 6799,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.152390999999625,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 6820,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.5382300000001123,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 6839,
+   "kind": "decision",
+   "status": 200,
+   "ms": 6.311209000000417,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 6860,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.0533290000003035,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 6880,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.9742450000003373,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 6899,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.428151000000071,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 6920,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.4016300000002957,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 6940,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.498318000000836,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 6959,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.157094000000143,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 6981,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.4163879999996425,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 7000,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.8370969999996305,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 7020,
+   "kind": "decision",
+   "status": 200,
+   "ms": 8.209003999999368,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 7040,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.6496189999998023,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 7060,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.754214999999931,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 7080,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.6885910000000877,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 7100,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.487347999999656,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 7119,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.153588000000127,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 7140,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.2822299999997995,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 7159,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.7264979999999923,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 7180,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.695658999999978,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 7200,
+   "kind": "decision",
+   "status": 200,
+   "ms": 5.0811079999994035,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 7219,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.561950999999681,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 7240,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.481072999999924,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 7260,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.7173269999993863,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 7279,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.990987000000132,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 7300,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.1057270000001154,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 7320,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.8627070000002277,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 7340,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.945429000000331,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 7359,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.7803520000006756,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 7380,
+   "kind": "decision",
+   "status": 200,
+   "ms": 5.756916999999703,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 7400,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.922139000000243,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 7419,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.931818000000021,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 7439,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.5823730000001888,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 7460,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.0634880000006888,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 7479,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.968160999999782,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 7499,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.277313999999933,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 7520,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.0252150000005713,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 7540,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.011685999999827,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 7559,
+   "kind": "decision",
+   "status": 200,
+   "ms": 6.706549999999879,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 7580,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.0585590000000593,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 7599,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.5727639999995517,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 7620,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.9507059999996272,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 7640,
+   "kind": "read",
+   "status": 200,
+   "ms": 4.864313999999467,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 7660,
+   "kind": "read",
+   "status": 200,
+   "ms": 5.3789230000002135,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 7679,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.791476999999759,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 7699,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.9550520000002507,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 7719,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.98819100000037,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 7740,
+   "kind": "decision",
+   "status": 200,
+   "ms": 6.339320000000043,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 7759,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.988803999999618,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 7779,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.863796999999977,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 7799,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.788488000000143,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 7819,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.788100000000668,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 7839,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.716867000000093,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 7859,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.9202919999997903,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 7879,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.878731999999218,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 7899,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.646639000000505,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 7919,
+   "kind": "decision",
+   "status": 200,
+   "ms": 5.309593999998469,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 7940,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.6378349999995407,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 7959,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.4157149999991816,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 7980,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.009580999998434,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 8000,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.835940999999366,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 8020,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.890955999999278,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 8039,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.668509000000995,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 8060,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.892496000000392,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 8080,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.71100800000022,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 8100,
+   "kind": "decision",
+   "status": 200,
+   "ms": 5.486023999999816,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 8120,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.460425999999643,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 8139,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.866055000000415,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 8159,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.467768000000433,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 8180,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.569894000000204,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 8200,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.702446000001146,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 8219,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.960189999999784,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 8240,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.5584930000004533,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 8259,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.2732799999994313,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 8280,
+   "kind": "decision",
+   "status": 200,
+   "ms": 5.9829829999998765,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 8300,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.7589350000016566,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 8320,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.835290000000896,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 8340,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.823139000000083,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 8360,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.5737149999986286,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 8380,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.7319690000003902,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 8400,
+   "kind": "read",
+   "status": 200,
+   "ms": 5.418375000001106,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 8419,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.264553999999407,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 8440,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.796030999999857,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 8460,
+   "kind": "decision",
+   "status": 200,
+   "ms": 5.664356999999654,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 8480,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.7270790000002307,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 8500,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.646693000000596,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 8519,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.7651539999988017,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 8539,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.6590799999994488,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 8559,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.356502000000546,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 8580,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.5974139999998442,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 8599,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.4198300000007293,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 8620,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.8454340000007505,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 8640,
+   "kind": "decision",
+   "status": 200,
+   "ms": 4.7950850000015635,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 8660,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.019188000000213,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 8683,
+   "kind": "read",
+   "status": 200,
+   "ms": 4.666041999998924,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 8699,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.628940999999031,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 8719,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.5627980000008392,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 8740,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.883997000000818,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 8760,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.336859999999433,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 8779,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.722572000000582,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 8799,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.0692089999993186,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 8820,
+   "kind": "decision",
+   "status": 200,
+   "ms": 4.697075000000041,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 8839,
+   "kind": "read",
+   "status": 200,
+   "ms": 1.9308149999997113,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 8859,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.3551639999986946,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 8880,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.2513939999989816,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 8899,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.286932999999408,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 8920,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.5022660000013275,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 8941,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.071647999999186,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 8960,
+   "kind": "read",
+   "status": 200,
+   "ms": 1.8289299999996729,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 8980,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.839108000000124,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 9000,
+   "kind": "decision",
+   "status": 200,
+   "ms": 4.334915000001274,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 9019,
+   "kind": "read",
+   "status": 200,
+   "ms": 4.39591499999915,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 9040,
+   "kind": "read",
+   "status": 200,
+   "ms": 1.9570050000002084,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 9060,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.269498999999996,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 9079,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.163289000000077,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 9099,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.539651999999478,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 9119,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.060036000000764,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 9139,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.457581000000573,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 9160,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.3204359999999724,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 9179,
+   "kind": "decision",
+   "status": 200,
+   "ms": 5.086836000000403,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 9200,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.1140400000003865,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 9220,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.6355970000004163,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 9240,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.521907000000283,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 9260,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.019188000000213,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 9280,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.7738070000013977,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 9300,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.0008679999991728,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 9320,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.1733729999996285,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 9340,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.559070999999676,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 9360,
+   "kind": "decision",
+   "status": 200,
+   "ms": 4.967721000000893,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 9380,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.828428000000713,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 9400,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.512271999999939,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 9420,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.0044120000002295,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 9440,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.3695799999986775,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 9459,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.973918000001504,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 9480,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.325380000000223,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 9500,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.687681999999768,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 9520,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.3433919999988575,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 9539,
+   "kind": "decision",
+   "status": 200,
+   "ms": 5.281125999999858,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 9560,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.106891999999789,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 9579,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.762759000001097,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 9599,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.2277780000003986,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 9620,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.754414999999426,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 9639,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.1679430000003777,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 9660,
+   "kind": "read",
+   "status": 200,
+   "ms": 4.958048000000417,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 9680,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.3618550000010146,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 9699,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.4988090000006196,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 9720,
+   "kind": "decision",
+   "status": 200,
+   "ms": 6.6230779999987135,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 9740,
+   "kind": "read",
+   "status": 200,
+   "ms": 5.582694999999148,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 9760,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.5466679999990447,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 9780,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.3081590000001597,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 9799,
+   "kind": "read",
+   "status": 200,
+   "ms": 4.925647000000026,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 9820,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.6965330000002723,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 9839,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.1891620000005787,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 9860,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.803756000001158,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 9880,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.2915259999990667,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 9899,
+   "kind": "decision",
+   "status": 200,
+   "ms": 5.291731000001164,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 9920,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.6848709999994753,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 9940,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.5523599999996804,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 9959,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.6765099999993254,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 9979,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.9586400000007416,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 9999,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.700018999999884,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 10019,
+   "kind": "read",
+   "status": 200,
+   "ms": 4.930700999999317,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 10039,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.6387850000010076,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 10060,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.1261040000008506,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 10079,
+   "kind": "decision",
+   "status": 200,
+   "ms": 5.214273999999932,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 10100,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.274699999999939,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 10119,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.951955000000453,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 10139,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.7710769999994227,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 10159,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.4503750000003492,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 10180,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.466415999999299,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 10200,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.2040190000006987,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 10220,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.9665230000009615,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 10239,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.381457000001319,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 10260,
+   "kind": "decision",
+   "status": 200,
+   "ms": 5.583577999999761,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 10280,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.6447250000001077,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 10299,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.469648000000234,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 10320,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.6922039999990375,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 10340,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.8450900000007096,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 10360,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.3963349999994534,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 10380,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.76676100000077,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 10400,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.866228000000774,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 10420,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.9541860000008455,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 10440,
+   "kind": "decision",
+   "status": 200,
+   "ms": 8.481759999998758,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 10459,
+   "kind": "read",
+   "status": 200,
+   "ms": 15.896394000001237,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 10479,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.9647530000002007,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 10500,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.4720040000011068,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 10519,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.0935850000005303,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 10540,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.801720999999816,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 10560,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.1546670000006998,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 10580,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.9815269999999146,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 10599,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.468223999998372,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 10620,
+   "kind": "decision",
+   "status": 200,
+   "ms": 9.429518999999345,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 10639,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.4782149999991816,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 10660,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.8676739999991696,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 10679,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.523521000000983,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 10700,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.823490999999194,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 10720,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.1847670000006474,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 10739,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.7737319999996544,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 10760,
+   "kind": "read",
+   "status": 200,
+   "ms": 1.9964250000011816,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 10779,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.5652229999996052,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 10800,
+   "kind": "decision",
+   "status": 200,
+   "ms": 4.585102000000916,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 10820,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.3942779999997583,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 10839,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.548875999998927,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 10860,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.4978050000008807,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 10880,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.6835189999983413,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 10899,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.8229280000014114,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 10919,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.7717140000004292,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 10939,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.584894000001441,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 10959,
+   "kind": "read",
+   "status": 200,
+   "ms": 4.3717539999997825,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 10980,
+   "kind": "decision",
+   "status": 200,
+   "ms": 5.19476399999985,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 11000,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.0502010000000155,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 11019,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.4540960000013,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 11040,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.2429859999992914,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 11059,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.0238479999989067,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 11079,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.1575549999997747,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 11100,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.543888000000152,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 11120,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.3651859999990847,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 11140,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.780574999998862,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 11160,
+   "kind": "decision",
+   "status": 200,
+   "ms": 9.267939999999726,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 11179,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.6051040000002104,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 11199,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.1278819999988627,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 11220,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.4632259999998496,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 11239,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.5697610000006534,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 11260,
+   "kind": "read",
+   "status": 200,
+   "ms": 4.1017400000000634,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 11279,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.199021000000357,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 11300,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.7915420000008453,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 11320,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.6957689999999275,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 11340,
+   "kind": "decision",
+   "status": 200,
+   "ms": 5.521758000000773,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 11359,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.2164749999992637,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 11380,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.151018999998996,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 11399,
+   "kind": "read",
+   "status": 200,
+   "ms": 4.242718000001332,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 11420,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.747574999999415,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 11440,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.4608230000012554,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 11459,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.907073999998829,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 11479,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.43492999999944,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 11500,
+   "kind": "read",
+   "status": 200,
+   "ms": 4.858621999999741,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 11519,
+   "kind": "decision",
+   "status": 200,
+   "ms": 6.278683000000456,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 11540,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.588553999999931,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 11559,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.5505400000001828,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 11580,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.904249000001073,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 11599,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.6214299999992363,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 11620,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.1041870000008203,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 11639,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.634256000001187,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 11660,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.9608680000001186,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 11679,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.799130999999761,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 11699,
+   "kind": "decision",
+   "status": 200,
+   "ms": 7.0584170000001905,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 11719,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.573123999998643,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 11739,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.0285070000009,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 11759,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.5504600000003848,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 11779,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.989203000000998,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 11799,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.27853099999993,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 11820,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.7955050000000483,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 11840,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.1785130000007484,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 11859,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.9109339999995427,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 11879,
+   "kind": "decision",
+   "status": 200,
+   "ms": 7.030258000000686,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 11900,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.833083000001352,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 11920,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.5961979999992764,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 11939,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.358487999999852,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 11960,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.7395159999996395,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 11981,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.270451000000321,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 11999,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.5082499999989523,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 12019,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.995390000000043,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 12039,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.790795999999318,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 12059,
+   "kind": "decision",
+   "status": 200,
+   "ms": 5.643737000000328,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 12079,
+   "kind": "read",
+   "status": 200,
+   "ms": 4.016376000001401,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 12099,
+   "kind": "read",
+   "status": 200,
+   "ms": 5.603204999999434,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 12120,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.36535399999957,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 12140,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.67222799999945,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 12159,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.278647999999521,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 12180,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.7973480000000563,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 12200,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.7051639999990584,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 12220,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.746068999998897,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 12240,
+   "kind": "decision",
+   "status": 200,
+   "ms": 4.913603000000876,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 12260,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.7586220000011963,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 12280,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.412357000001066,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 12299,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.7608469999995577,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 12319,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.2877429999989545,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 12340,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.9416280000004917,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 12360,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.0476380000000063,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 12380,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.835848000000624,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 12400,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.4053860000003624,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 12420,
+   "kind": "decision",
+   "status": 200,
+   "ms": 5.565599999999904,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 12439,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.468391000000338,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 12459,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.369355999999243,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 12480,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.724970999999641,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 12500,
+   "kind": "read",
+   "status": 200,
+   "ms": 4.116555000000517,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 12520,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.7595799999999144,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 12540,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.865443000000596,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 12560,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.557690999999977,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 12580,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.703639999999723,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 12600,
+   "kind": "decision",
+   "status": 200,
+   "ms": 5.956636000000799,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 12620,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.892954999999347,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 12639,
+   "kind": "read",
+   "status": 200,
+   "ms": 4.006662999998298,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 12660,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.656459999998333,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 12681,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.0852629999990313,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 12700,
+   "kind": "read",
+   "status": 200,
+   "ms": 6.472459000000526,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 12720,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.7409200000001874,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 12739,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.873795000001337,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 12759,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.66475999999966,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 12779,
+   "kind": "decision",
+   "status": 200,
+   "ms": 6.150928999999451,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 12800,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.6149139999997715,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 12819,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.9915239999991172,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 12840,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.4201840000005177,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 12859,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.0171149999987392,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 12879,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.3220880000008037,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 12900,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.6599420000002283,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 12920,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.2116060000007565,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 12939,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.499481000000742,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 12960,
+   "kind": "decision",
+   "status": 200,
+   "ms": 4.912097000000358,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 12980,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.7912099999994098,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 13000,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.2315639999997074,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 13019,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.7857139999996434,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 13039,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.992255999999543,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 13059,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.3032509999993636,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 13080,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.9552560000011,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 13100,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.7565230000000156,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 13120,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.8154389999999694,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 13140,
+   "kind": "decision",
+   "status": 200,
+   "ms": 6.139634999999544,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 13159,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.7339179999999033,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 13179,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.4907339999990654,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 13200,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.058925999999701,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 13220,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.25138700000025,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 13239,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.746242000001075,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 13259,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.998063999999431,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 13280,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.592442999999548,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 13299,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.132740000000922,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 13320,
+   "kind": "decision",
+   "status": 200,
+   "ms": 5.4949369999994815,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 13339,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.4856650000001537,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 13360,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.2142730000014126,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 13379,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.7520089999998163,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 13399,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.1451450000004115,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 13420,
+   "kind": "read",
+   "status": 200,
+   "ms": 5.568865999999616,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 13439,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.34154800000033,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 13460,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.871960999998919,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 13479,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.0514540000003763,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 13500,
+   "kind": "decision",
+   "status": 200,
+   "ms": 6.277315999999701,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 13520,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.691656000000876,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 13540,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.0896820000016305,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 13559,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.5901649999996152,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 13580,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.8916040000003704,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 13600,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.758153000000675,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 13620,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.529495999999199,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 13640,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.536593000000721,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 13660,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.325059999999212,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 13680,
+   "kind": "decision",
+   "status": 200,
+   "ms": 5.040353000000323,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 13699,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.7758040000007895,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 13719,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.4615610000000743,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 13740,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.2390340000001743,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 13759,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.097319000000425,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 13780,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.3858669999990525,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 13799,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.5056540000005043,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 13820,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.0274309999986144,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 13840,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.499348999999711,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 13860,
+   "kind": "decision",
+   "status": 200,
+   "ms": 6.781417999998666,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 13880,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.8067659999996977,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 13900,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.0900560000009136,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 13920,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.928514000001087,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 13940,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.492011000000275,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 13960,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.0178329999998823,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 13980,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.1960309999994934,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 14000,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.135820000001331,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 14020,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.2292730000008305,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 14039,
+   "kind": "decision",
+   "status": 200,
+   "ms": 6.466357999999673,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 14060,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.2103449999995064,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 14079,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.7427110000007815,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 14099,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.399745000000621,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 14120,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.9414710000000923,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 14140,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.277260999999271,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 14159,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.786656000000221,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 14179,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.420829999999114,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 14200,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.34476899999936,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 14219,
+   "kind": "decision",
+   "status": 200,
+   "ms": 5.373063999999431,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 14240,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.642820999999458,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 14260,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.790236000000732,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 14280,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.7112059999999474,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 14299,
+   "kind": "read",
+   "status": 200,
+   "ms": 4.917987000000721,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 14319,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.7671859999991284,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 14339,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.9453059999996185,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 14360,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.627010000000155,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 14379,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.1182339999995747,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 14400,
+   "kind": "decision",
+   "status": 200,
+   "ms": 9.382152000000133,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 14419,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.0414620000010473,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 14439,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.689300000000003,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 14459,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.0974810000006983,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 14480,
+   "kind": "read",
+   "status": 200,
+   "ms": 5.174227999999857,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 14500,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.7742230000003474,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 14520,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.3627699999997276,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 14539,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.0186139999987063,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 14560,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.533744000000297,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 14579,
+   "kind": "decision",
+   "status": 200,
+   "ms": 8.045663999999306,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 14600,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.3516019999988202,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 14620,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.8480619999991177,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 14640,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.766681000000972,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 14660,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.931919000000562,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 14679,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.26698099999885,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 14700,
+   "kind": "read",
+   "status": 200,
+   "ms": 6.262877999999546,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 14720,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.416246000000683,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 14740,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.8474569999998494,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 14760,
+   "kind": "decision",
+   "status": 200,
+   "ms": 7.490383000000293,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 14779,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.6709389999996347,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 14800,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.308236000000761,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 14819,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.7134509999996226,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 14839,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.0600549999999203,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 14860,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.5534979999993084,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 14879,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.5452969999987545,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 14900,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.0158510000001115,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 14920,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.3811989999994694,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 14940,
+   "kind": "decision",
+   "status": 200,
+   "ms": 7.354158000000098,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 14959,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.2537670000001526,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 14980,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.873403999999937,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 15000,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.3446679999997286,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 15019,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.6887040000001434,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 15040,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.3748150000010355,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 15060,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.561509000001024,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 15079,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.4489770000000135,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 15100,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.0811499999999796,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 15119,
+   "kind": "decision",
+   "status": 200,
+   "ms": 12.581807000000481,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 15139,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.651882000000114,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 15160,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.4587010000013834,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 15180,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.8004340000006778,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 15199,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.3069700000014564,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 15220,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.517675999999483,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 15240,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.131344999999783,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 15260,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.896056999999928,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 15280,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.1019969999997556,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 15299,
+   "kind": "decision",
+   "status": 200,
+   "ms": 6.523896999999124,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 15320,
+   "kind": "read",
+   "status": 200,
+   "ms": 1.9385350000011385,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 15340,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.4122299999999086,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 15359,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.41117099999974,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 15380,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.799419000000853,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 15400,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.1830709999994724,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 15419,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.6830920000011247,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 15440,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.879715999999462,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 15460,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.847381999999925,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 15480,
+   "kind": "decision",
+   "status": 200,
+   "ms": 5.063022000000274,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 15499,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.666164000000208,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 15519,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.098679999999149,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 15541,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.6467110000012326,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 15560,
+   "kind": "read",
+   "status": 200,
+   "ms": 4.141188000001421,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 15579,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.3488460000007763,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 15600,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.1664899999996123,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 15620,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.9195459999991726,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 15639,
+   "kind": "read",
+   "status": 200,
+   "ms": 6.900730999999723,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 15659,
+   "kind": "decision",
+   "status": 200,
+   "ms": 9.568874000000505,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 15680,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.621245000000272,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 15700,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.338819999999032,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 15719,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.6491470000000845,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 15739,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.3339020000003075,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 15760,
+   "kind": "read",
+   "status": 200,
+   "ms": 10.030169999999998,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 15780,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.9265830000003916,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 15800,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.5359019999996235,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 15820,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.588846000000558,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 15839,
+   "kind": "decision",
+   "status": 200,
+   "ms": 5.34933699999965,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 15860,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.0015239999993355,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 15880,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.984823000000688,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 15899,
+   "kind": "read",
+   "status": 200,
+   "ms": 13.328330999998798,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 15920,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.747847999999067,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 15940,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.7430010000007314,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 15960,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.9076050000003306,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 15980,
+   "kind": "read",
+   "status": 200,
+   "ms": 4.112247000000934,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 16000,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.223295000001599,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 16040,
+   "kind": "read",
+   "status": 200,
+   "ms": 5.398334999999861,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 16060,
+   "kind": "read",
+   "status": 200,
+   "ms": 6.764076999999816,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 16080,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.4812440000023344,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 16019,
+   "kind": "decision",
+   "status": 200,
+   "ms": 64.30265100000179,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 16100,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.243978000002244,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 16119,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.804044000000431,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 16139,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.898064000000886,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 16159,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.192438999998558,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 16180,
+   "kind": "read",
+   "status": 200,
+   "ms": 4.223952999996982,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 16200,
+   "kind": "decision",
+   "status": 200,
+   "ms": 8.893165000001318,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 16219,
+   "kind": "read",
+   "status": 200,
+   "ms": 4.545310999998037,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 16240,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.121285999997781,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 16259,
+   "kind": "read",
+   "status": 200,
+   "ms": 4.497199999997974,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 16280,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.135136999997485,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 16299,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.9185079999988375,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 16319,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.9677709999996296,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 16340,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.8517590000010387,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 16360,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.1058200000006764,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 16380,
+   "kind": "decision",
+   "status": 200,
+   "ms": 8.138003000000026,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 16399,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.728183999999601,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 16420,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.283692000000883,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 16439,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.8755799999999,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 16459,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.6304479999998875,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 16479,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.962352999998984,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 16499,
+   "kind": "read",
+   "status": 200,
+   "ms": 4.0264709999974,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 16520,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.9615929999999935,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 16540,
+   "kind": "read",
+   "status": 200,
+   "ms": 7.975159999998141,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 16560,
+   "kind": "decision",
+   "status": 200,
+   "ms": 8.213418999999703,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 16579,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.9523969999972905,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 16600,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.0382239999999,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 16620,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.656450999998924,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 16640,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.911943999999494,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 16660,
+   "kind": "read",
+   "status": 200,
+   "ms": 4.1227429999999,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 16679,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.550757999997586,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 16700,
+   "kind": "read",
+   "status": 200,
+   "ms": 4.067101000000548,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 16719,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.2779149999987567,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 16740,
+   "kind": "decision",
+   "status": 200,
+   "ms": 9.096757999999681,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 16760,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.4397870000029798,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 16780,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.798905999999988,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 16800,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.310401999999158,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 16820,
+   "kind": "read",
+   "status": 200,
+   "ms": 5.235881000000518,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 16839,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.2736619999996037,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 16860,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.6817560000017693,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 16880,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.2302740000013728,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 16899,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.660889999999199,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 16920,
+   "kind": "decision",
+   "status": 200,
+   "ms": 5.394860000000335,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 16940,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.4679229999965173,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 16959,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.2249549999978626,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 16980,
+   "kind": "read",
+   "status": 200,
+   "ms": 4.769929000001866,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 17000,
+   "kind": "read",
+   "status": 200,
+   "ms": 5.048724999996921,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 17020,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.818288999998913,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 17040,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.4317039999987173,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 17060,
+   "kind": "read",
+   "status": 200,
+   "ms": 4.084532999997464,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 17080,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.884600000001228,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 17100,
+   "kind": "decision",
+   "status": 200,
+   "ms": 7.232694999998785,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 17119,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.6724900000008347,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 17139,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.9493509999992966,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 17159,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.598158999997395,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 17179,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.230970000000525,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 17199,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.556501000002754,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 17220,
+   "kind": "read",
+   "status": 200,
+   "ms": 4.237071000003198,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 17239,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.8728749999972933,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 17259,
+   "kind": "read",
+   "status": 200,
+   "ms": 5.433328999999503,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 17280,
+   "kind": "decision",
+   "status": 200,
+   "ms": 5.549718999998731,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 17300,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.0542869999990216,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 17320,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.8347560000001977,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 17340,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.275240999999369,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 17359,
+   "kind": "read",
+   "status": 200,
+   "ms": 8.066599999998289,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 17380,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.4211819999982254,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 17399,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.0481650000001537,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 17419,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.4737649999988207,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 17440,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.79370199999903,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 17460,
+   "kind": "decision",
+   "status": 200,
+   "ms": 7.949078000001464,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 17479,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.620612999999139,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 17499,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.3115059999981895,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 17520,
+   "kind": "read",
+   "status": 200,
+   "ms": 5.2540420000004815,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 17540,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.571405999999115,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 17560,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.894717999999557,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 17580,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.586328000001231,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 17600,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.1525169999986247,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 17619,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.854364999999234,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 17639,
+   "kind": "decision",
+   "status": 200,
+   "ms": 9.114536000000953,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 17660,
+   "kind": "read",
+   "status": 200,
+   "ms": 4.45730900000126,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 17679,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.1886579999991227,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 17700,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.684465000002092,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 17720,
+   "kind": "read",
+   "status": 200,
+   "ms": 5.8582490000007965,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 17740,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.6086119999999937,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 17759,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.854546999999002,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 17779,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.435218000002351,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 17800,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.335544999998092,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 17819,
+   "kind": "decision",
+   "status": 200,
+   "ms": 8.241186000002926,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 17840,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.0974849999984144,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 17859,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.349974000000657,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 17880,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.0914599999996426,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 17900,
+   "kind": "read",
+   "status": 200,
+   "ms": 4.612430000001041,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 17920,
+   "kind": "read",
+   "status": 200,
+   "ms": 4.725301000002219,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 17940,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.1491340000029595,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 17960,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.5855719999999565,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 17980,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.8023450000000594,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 18000,
+   "kind": "decision",
+   "status": 200,
+   "ms": 5.789146999999502,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 18020,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.1898199999995995,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 18040,
+   "kind": "read",
+   "status": 200,
+   "ms": 7.739003999999113,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 18060,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.173039000001154,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 18079,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.3915280000001076,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 18100,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.3303850000011153,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 18120,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.8481169999977283,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 18140,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.855411999997159,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 18160,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.167457999999897,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 18180,
+   "kind": "decision",
+   "status": 200,
+   "ms": 7.5043600000026345,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 18200,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.8782280000013998,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 18220,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.404867999997805,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 18239,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.923746000000392,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 18260,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.176455000000715,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 18280,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.246917000000394,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 18299,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.463606000001164,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 18320,
+   "kind": "read",
+   "status": 200,
+   "ms": 6.960323999999673,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 18340,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.559567000000243,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 18360,
+   "kind": "decision",
+   "status": 200,
+   "ms": 5.311115000000427,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 18379,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.4868329999990237,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 18400,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.7087370000008377,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 18420,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.0476380000000063,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 18440,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.7617360000003828,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 18460,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.2002679999968677,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 18479,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.6077839999998105,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 18500,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.303388000000268,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 18520,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.9592539999975997,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 18540,
+   "kind": "decision",
+   "status": 200,
+   "ms": 8.320402000001195,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 18559,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.839907999998104,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 18579,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.0723739999993995,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 18599,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.8236240000005637,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 18619,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.3774239999984275,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 18640,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.016801999998279,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 18659,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.1350559999991674,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 18679,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.570647000000463,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 18699,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.5193189999990864,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 18720,
+   "kind": "decision",
+   "status": 200,
+   "ms": 5.37303200000315,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 18740,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.3954309999971883,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 18760,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.0362050000003364,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 18780,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.2589440000010654,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 18800,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.0353660000000673,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 18820,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.1086209999994026,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 18840,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.9618829999999434,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 18859,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.3693940000011935,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 18880,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.786748999998963,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 18900,
+   "kind": "decision",
+   "status": 200,
+   "ms": 9.057368000001588,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 18920,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.8558159999993222,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 18940,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.7881449999986216,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 18960,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.8134829999980866,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 18982,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.1686509999999544,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 18999,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.588739999999234,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 19019,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.912162000000535,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 19039,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.888901000002079,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 19059,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.6329010000008566,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 19080,
+   "kind": "decision",
+   "status": 200,
+   "ms": 6.225499000000127,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 19100,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.9504960000012943,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 19120,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.4357469999995374,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 19139,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.8180370000009134,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 19159,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.1359789999987697,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 19179,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.8874910000013188,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 19199,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.569964999998774,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 19219,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.0560829999994894,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 19239,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.5149160000000848,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 19260,
+   "kind": "decision",
+   "status": 200,
+   "ms": 6.61005600000135,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 19280,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.6349589999990712,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 19300,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.679878999999346,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 19320,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.7671450000016193,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 19339,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.0971800000006624,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 19360,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.4735140000011597,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 19379,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.8701570000011998,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 19399,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.4333980000010342,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 19420,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.0456859999976587,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 19440,
+   "kind": "decision",
+   "status": 200,
+   "ms": 5.738882999998168,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 19460,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.0863380000009784,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 19479,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.4247340000001714,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 19500,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.7103210000022955,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 19520,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.539733999998134,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 19540,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.765357000000222,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 19559,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.5620380000000296,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 19580,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.167424999999639,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 19599,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.884651999997004,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 19619,
+   "kind": "decision",
+   "status": 200,
+   "ms": 7.732959000000847,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 19639,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.6805349999995087,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 19659,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.2657110000000102,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 19680,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.5022769999995944,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 19699,
+   "kind": "read",
+   "status": 200,
+   "ms": 8.719941999999719,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 19719,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.660965999999462,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 19740,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.962368000000424,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 19759,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.738765999998577,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 19780,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.236439000000246,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 19799,
+   "kind": "decision",
+   "status": 200,
+   "ms": 5.9395129999975325,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 19819,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.9227719999980764,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 19840,
+   "kind": "read",
+   "status": 200,
+   "ms": 4.055218999998033,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 19860,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.228425999997853,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 19879,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.5342149999996764,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 19900,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.6403189999982715,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 19920,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.3853759999983595,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 19939,
+   "kind": "read",
+   "status": 200,
+   "ms": 3.264975999998569,
+   "instance": "api2",
+   "timeout": false
+  },
+  {
+   "at": 19960,
+   "kind": "read",
+   "status": 200,
+   "ms": 2.3028529999974126,
+   "instance": "api1",
+   "timeout": false
+  },
+  {
+   "at": 19980,
+   "kind": "decision",
+   "status": 200,
+   "ms": 5.9064739999994345,
+   "instance": "api2",
+   "timeout": false
+  }
+ ]
+}

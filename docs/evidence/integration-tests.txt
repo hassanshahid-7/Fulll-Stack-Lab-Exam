@@ -1,0 +1,118 @@
+TAP version 13
+# Subtest: bad password is 401 and missing token is 401
+ok 1 - bad password is 401 and missing token is 401
+  ---
+  duration_ms: 20.410144
+  type: 'test'
+  ...
+# Subtest: unknown fields and foreign payload are 400
+ok 2 - unknown fields and foreign payload are 400
+  ---
+  duration_ms: 6.381397
+  type: 'test'
+  ...
+# Subtest: the operator cannot open a show (403) and nothing is recorded
+ok 3 - the operator cannot open a show (403) and nothing is recorded
+  ---
+  duration_ms: 5.546902
+  type: 'test'
+  ...
+# Subtest: identical retry returns the original; a reused key with new meaning is 409
+ok 4 - identical retry returns the original; a reused key with new meaning is 409
+  ---
+  duration_ms: 17.400003
+  type: 'test'
+  ...
+# Subtest: two first commands on a show with no row: exactly one is accepted
+ok 5 - two first commands on a show with no row: exactly one is accepted
+  ---
+  duration_ms: 9.677206
+  type: 'test'
+  ...
+# Subtest: 20 concurrent copies of one command produce one journal entry
+ok 6 - 20 concurrent copies of one command produce one journal entry
+  ---
+  duration_ms: 99.536436
+  type: 'test'
+  ...
+# Subtest: independent shows progress concurrently
+ok 7 - independent shows progress concurrently
+  ---
+  duration_ms: 23.143184
+  type: 'test'
+  ...
+# Subtest: full performance: queue, record, submit, publish; history is pinned and cached
+ok 8 - full performance: queue, record, submit, publish; history is pinned and cached
+  ---
+  duration_ms: 124.793448
+  type: 'test'
+  ...
+# Subtest: private preview never advances the live show
+ok 9 - private preview never advances the live show
+  ---
+  duration_ms: 14.952382
+  type: 'test'
+  ...
+# Subtest: a signed-out token is rejected
+ok 10 - a signed-out token is rejected
+  ---
+  duration_ms: 7.561362
+  type: 'test'
+  ...
+# Subtest: service predictions agree with recorded offline predictions
+ok 11 - service predictions agree with recorded offline predictions
+  ---
+  duration_ms: 16.845988
+  type: 'test'
+  ...
+# Subtest: malformed score is 400; an unattainable image reaches analysis
+ok 12 - malformed score is 400; an unattainable image reaches analysis
+  ---
+  duration_ms: 38.959577
+  type: 'test'
+  ...
+# Subtest: metrics expose decisions and cache activity
+ok 13 - metrics expose decisions and cache activity
+  ---
+  duration_ms: 5.122037
+  type: 'test'
+  ...
+# Subtest: a held show lock bounds the wait on that show and leaves other shows free
+ok 14 - a held show lock bounds the wait on that show and leaves other shows free
+  ---
+  duration_ms: 323.513267
+  type: 'test'
+  ...
+# Subtest: the database refuses to edit or delete journal rows
+ok 15 - the database refuses to edit or delete journal rows
+  ---
+  duration_ms: 6.505258
+  type: 'test'
+  ...
+# Subtest: an accepted concession creates a linked show that only opens its revised score
+ok 16 - an accepted concession creates a linked show that only opens its revised score
+  ---
+  duration_ms: 111.722677
+  type: 'test'
+  ...
+# Subtest: other requests stay quick while a four-cube state is being solved
+ok 17 - other requests stay quick while a four-cube state is being solved
+  ---
+  duration_ms: 10833.72789
+  type: 'test'
+  ...
+# Subtest: control characters in names and keys are 400, not 500
+ok 18 - control characters in names and keys are 400, not 500
+  ---
+  duration_ms: 10.303218
+  type: 'test'
+  ...
+1..18
+# tests 18
+# suites 0
+# pass 18
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 12012.432473
